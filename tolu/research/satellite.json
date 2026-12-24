@@ -1,0 +1,458 @@
+[
+ {
+  "name": "s_95163",
+  "file": "satellite/s_95163.jpg",
+  "date": "Google Maps, composite; (c) 2026 Google, Airbus, Maxar",
+  "source": "https://www.google.com/maps/@9.5163,-75.588,19z/data=!3m1!1e3 (captured 2026-12-24)",
+  "points": [
+   {
+    "px": [
+     100,
+     100
+    ],
+    "lonlat": [
+     -75.58979139,
+     9.51753724
+    ]
+   },
+   {
+    "px": [
+     1100,
+     850
+    ],
+    "lonlat": [
+     -75.58624759,
+     9.51491597
+    ]
+   },
+   {
+    "px": [
+     100,
+     850
+    ],
+    "lonlat": [
+     -75.58979139,
+     9.51491597
+    ]
+   }
+  ]
+ },
+ {
+  "name": "s_95139",
+  "file": "satellite/s_95139.jpg",
+  "date": "Google Maps, composite; (c) 2026 Google, Airbus, Maxar",
+  "source": "https://www.google.com/maps/@9.5139,-75.5868,19z/data=!3m1!1e3 (captured 2026-12-24)",
+  "points": [
+   {
+    "px": [
+     100,
+     100
+    ],
+    "lonlat": [
+     -75.58859139,
+     9.51513725
+    ]
+   },
+   {
+    "px": [
+     1100,
+     850
+    ],
+    "lonlat": [
+     -75.58504759,
+     9.51251596
+    ]
+   },
+   {
+    "px": [
+     100,
+     850
+    ],
+    "lonlat": [
+     -75.58859139,
+     9.51251596
+    ]
+   }
+  ]
+ },
+ {
+  "name": "s_95113",
+  "file": "satellite/s_95113.jpg",
+  "date": "Google Maps, composite; (c) 2026 Google, Airbus, Maxar",
+  "source": "https://www.google.com/maps/@9.5113,-75.5868,19z/data=!3m1!1e3 (captured 2026-12-24)",
+  "points": [
+   {
+    "px": [
+     100,
+     100
+    ],
+    "lonlat": [
+     -75.58859139,
+     9.51253726
+    ]
+   },
+   {
+    "px": [
+     1100,
+     850
+    ],
+    "lonlat": [
+     -75.58504759,
+     9.50991595
+    ]
+   },
+   {
+    "px": [
+     100,
+     850
+    ],
+    "lonlat": [
+     -75.58859139,
+     9.50991595
+    ]
+   }
+  ]
+ },
+ {
+  "name": "s_95085",
+  "file": "satellite/s_95085.jpg",
+  "date": "Google Maps, composite; (c) 2026 Google, Airbus, Maxar",
+  "source": "https://www.google.com/maps/@9.5085,-75.5855,19z/data=!3m1!1e3 (captured 2026-12-24)",
+  "points": [
+   {
+    "px": [
+     100,
+     100
+    ],
+    "lonlat": [
+     -75.58729139,
+     9.50973727
+    ]
+   },
+   {
+    "px": [
+     1100,
+     850
+    ],
+    "lonlat": [
+     -75.58374759,
+     9.50711594
+    ]
+   },
+   {
+    "px": [
+     100,
+     850
+    ],
+    "lonlat": [
+     -75.58729139,
+     9.50711594
+    ]
+   }
+  ]
+ },
+ {
+  "name": "s_95058",
+  "file": "satellite/s_95058.jpg",
+  "date": "Google Maps, composite; (c) 2026 Google, Airbus, Maxar",
+  "source": "https://www.google.com/maps/@9.5058,-75.5845,19z/data=!3m1!1e3 (captured 2026-12-24)",
+  "points": [
+   {
+    "px": [
+     100,
+     100
+    ],
+    "lonlat": [
+     -75.58629139,
+     9.50703728
+    ]
+   },
+   {
+    "px": [
+     1100,
+     850
+    ],
+    "lonlat": [
+     -75.58274759,
+     9.50441592
+    ]
+   },
+   {
+    "px": [
+     100,
+     850
+    ],
+    "lonlat": [
+     -75.58629139,
+     9.50441592
+    ]
+   }
+  ]
+ },
+ {
+  "name": "s_95031",
+  "file": "satellite/s_95031.jpg",
+  "date": "Google Maps, composite; (c) 2026 Google, Airbus, Maxar",
+  "source": "https://www.google.com/maps/@9.5031,-75.5835,19z/data=!3m1!1e3 (captured 2026-12-24)",
+  "points": [
+   {
+    "px": [
+     100,
+     100
+    ],
+    "lonlat": [
+     -75.58529139,
+     9.50433728
+    ]
+   },
+   {
+    "px": [
+     1100,
+     850
+    ],
+    "lonlat": [
+     -75.58174759,
+     9.50171591
+    ]
+   },
+   {
+    "px": [
+     100,
+     850
+    ],
+    "lonlat": [
+     -75.58529139,
+     9.50171591
+    ]
+   }
+  ]
+ },
+ {
+  "name": "s_95004",
+  "file": "satellite/s_95004.jpg",
+  "date": "Google Maps, composite; (c) 2026 Google, Airbus, Maxar",
+  "source": "https://www.google.com/maps/@9.5004,-75.5825,19z/data=!3m1!1e3 (captured 2026-12-24)",
+  "points": [
+   {
+    "px": [
+     100,
+     100
+    ],
+    "lonlat": [
+     -75.58429139,
+     9.50163729
+    ]
+   },
+   {
+    "px": [
+     1100,
+     850
+    ],
+    "lonlat": [
+     -75.58074759,
+     9.4990159
+    ]
+   },
+   {
+    "px": [
+     100,
+     850
+    ],
+    "lonlat": [
+     -75.58429139,
+     9.4990159
+    ]
+   }
+  ]
+ },
+ {
+  "name": "s_94977",
+  "file": "satellite/s_94977.jpg",
+  "date": "Google Maps, composite; (c) 2026 Google, Airbus, Maxar",
+  "source": "https://www.google.com/maps/@9.4977,-75.5815,19z/data=!3m1!1e3 (captured 2026-12-24)",
+  "points": [
+   {
+    "px": [
+     100,
+     100
+    ],
+    "lonlat": [
+     -75.58329139,
+     9.4989373
+    ]
+   },
+   {
+    "px": [
+     1100,
+     850
+    ],
+    "lonlat": [
+     -75.57974759,
+     9.49631589
+    ]
+   },
+   {
+    "px": [
+     100,
+     850
+    ],
+    "lonlat": [
+     -75.58329139,
+     9.49631589
+    ]
+   }
+  ]
+ },
+ {
+  "name": "s_94950",
+  "file": "satellite/s_94950.jpg",
+  "date": "Google Maps, composite; (c) 2026 Google, Airbus, Maxar",
+  "source": "https://www.google.com/maps/@9.495,-75.5805,19z/data=!3m1!1e3 (captured 2026-12-24)",
+  "points": [
+   {
+    "px": [
+     100,
+     100
+    ],
+    "lonlat": [
+     -75.58229139,
+     9.49623731
+    ]
+   },
+   {
+    "px": [
+     1100,
+     850
+    ],
+    "lonlat": [
+     -75.57874759,
+     9.49361588
+    ]
+   },
+   {
+    "px": [
+     100,
+     850
+    ],
+    "lonlat": [
+     -75.58229139,
+     9.49361588
+    ]
+   }
+  ]
+ },
+ {
+  "name": "z20_apron",
+  "file": "satellite/z20_apron.jpg",
+  "date": "Google Maps, composite; (c) 2026 Google, Airbus, Maxar",
+  "source": "https://www.google.com/maps/@9.51375,-75.5868,20z/data=!3m1!1e3 (captured 2026-12-24)",
+  "points": [
+   {
+    "px": [
+     100,
+     100
+    ],
+    "lonlat": [
+     -75.58769569,
+     9.51436862
+    ]
+   },
+   {
+    "px": [
+     1100,
+     850
+    ],
+    "lonlat": [
+     -75.5859238,
+     9.51305798
+    ]
+   },
+   {
+    "px": [
+     100,
+     850
+    ],
+    "lonlat": [
+     -75.58769569,
+     9.51305798
+    ]
+   }
+  ]
+ },
+ {
+  "name": "z20_road",
+  "file": "satellite/z20_road.jpg",
+  "date": "Google Maps, composite; (c) 2026 Google, Airbus, Maxar",
+  "source": "https://www.google.com/maps/@9.5147,-75.5863,20z/data=!3m1!1e3 (captured 2026-12-24)",
+  "points": [
+   {
+    "px": [
+     100,
+     100
+    ],
+    "lonlat": [
+     -75.58719569,
+     9.51531862
+    ]
+   },
+   {
+    "px": [
+     1100,
+     850
+    ],
+    "lonlat": [
+     -75.5854238,
+     9.51400798
+    ]
+   },
+   {
+    "px": [
+     100,
+     850
+    ],
+    "lonlat": [
+     -75.58719569,
+     9.51400798
+    ]
+   }
+  ]
+ },
+ {
+  "name": "z21_term",
+  "file": "satellite/z21_term.jpg",
+  "date": "Google Maps, composite; (c) 2026 Google, Airbus, Maxar",
+  "source": "https://www.google.com/maps/@9.51415,-75.5859,21z/data=!3m1!1e3 (captured 2026-12-24)",
+  "points": [
+   {
+    "px": [
+     100,
+     100
+    ],
+    "lonlat": [
+     -75.58634785,
+     9.51445931
+    ]
+   },
+   {
+    "px": [
+     1100,
+     850
+    ],
+    "lonlat": [
+     -75.5854619,
+     9.51380399
+    ]
+   },
+   {
+    "px": [
+     100,
+     850
+    ],
+    "lonlat": [
+     -75.58634785,
+     9.51380399
+    ]
+   }
+  ]
+ }
+]

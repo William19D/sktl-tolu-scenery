@@ -1,0 +1,43 @@
+{{ICAO}} - Golfo de Morrosquillo Airport, Tolu, Colombia - X-Plane 11
+Version {{VERSION}}
+
+INSTALL
+1. Install these free libraries first. They are not included: they belong to their authors.
+{{LIBRARIES}}
+2. Remove or disable any other scenery of {{ICAO}} in Custom Scenery: both would be mixed.
+3. Copy the folder {{FOLDER}} into X-Plane 11/Custom Scenery. The result must be:
+     X-Plane 11/Custom Scenery/{{FOLDER}}/Earth nav data/apt.dat
+4. Start X-Plane 11 once and close it.
+5. Open Custom Scenery/scenery_packs.ini. {{FOLDER}} must be above Global Airports and above any orthophoto or mesh.
+
+STATUS
+Version {{VERSION}} passes every automatic check of the project, but nobody has reported a test in X-Plane 11 yet.
+
+AT NIGHT
+The lamps light the ground only with Settings > Graphics > Visual Effects at High (HDR).
+
+WHAT TO SEE FIRST
+- The terminal from the apron and from the car park; its interior can be seen through the entrance.
+- The 2,200 m runway. On the old stretch the side lines are 16 m apart inside the 45 m of asphalt, as on current satellite images.
+- The green fence and the gate on the north side.
+
+NO AIRCRAFT
+The stands are free for yours.
+
+ASSUMED (no photo shows it)
+- The size of the marks of end 17, copied from end 35.
+- Stand 2 on the old apron.
+- Walls and heights of the houses nearby; their plan and roof come from satellite images.
+- The runway has no lights: no document or photo shows them installed.
+
+ROADS
+If a road of the simulator crosses the airport, open an issue with a screenshot (address below).
+
+IF SOMETHING LOOKS WRONG
+Open an issue with a screenshot and the file Log.txt: https://github.com/William19D/sktl-tolu-scenery/issues
+
+CREDITS
+Models, textures and ground were made for this scenery. Dated photos, videos and satellite images were used only as reference and are not included.
+Names and logos of airlines and companies belong to their owners; they appear because they are at the real airport.
+Contains data from OpenStreetMap contributors, ODbL 1.0. https://www.openstreetmap.org/copyright
+Not for real navigation.
