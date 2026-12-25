@@ -60,7 +60,7 @@ Plan axes: s along the runway (+s south, towards end 35), t to the west (+t towa
 | White tents, silver generator and trucks of Aug 2026 | belonged to the presidential visit: not modelled |
 | Works: what stands at each place | the kinds of machine are those of V3, but not how many (V3: two graders and three dump trucks; here one and four), and two trucks stand where V3 shows them; the rest is placed where work was left in August, and the things of the slab are read as pallets, drums, sweeper and forklift because of their length |
 | Works: look of the machines | that of the free libraries: blue dump truck and Volvo grader, where V3 shows white trucks and a Caterpillar. The excavator of S1 and the backhoe loader of V3 are left out: no library that this scenery needs has them |
-| Works: bulldozer | V3 shows one at 0:00; its place at the end of the soil ridge is assumed, and so is its size (model of MisterX, never seen here): 6 x 3.2 m kept free |
+| Works: wheel loader | V3 shows a bulldozer at 0:00. The model that MisterX calls Bulldozer is a wheel loader (seen in X-Plane on 25 December 2026): it stays as the closest one of the libraries. Its place at the end of the soil ridge is assumed |
 | Works: heap of base material | one like it in V3 at 0:31; its place at the north end of the strip is assumed |
 | Works: cones, crew | cones and the task of each worker are assumed; vests and number of people after V3 |
 | Runway lights | none modelled: no document or photo shows them installed |

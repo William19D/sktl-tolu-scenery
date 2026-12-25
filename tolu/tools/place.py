@@ -192,7 +192,7 @@ machine(CON + "dump_trucks/1", -94.1, -908.7, WEST + 3, 7.0, 2.4)
 machine(CON + "dump_trucks/1", -79.4, -907.2, NORTH - 2, 7.0, 2.4)
 machine(CON + "brooms/1", -134.3, -938.2, WEST, 3.92, 2.42)
 machine(CON + "forklifts/1", -116.7, -961.9, EAST, 4.41, 1.60)
-machine(MXV + "Vehicles/Construction/Bulldozer", -72.6, -875.8, EAST, 6.0, 3.2, False)                      # size not known: 6 x 3.2 m kept free
+machine(MXV + "Vehicles/Construction/Bulldozer", -72.6, -875.8, EAST, 6.0, 3.2, False)                      # called Bulldozer, but it is a wheel loader (seen in the simulator); 6 x 3.2 m kept free
 machine(MXV + "Airport/Vehicles/Trucks/Pickup_White", -68.9, -900.8, WEST, 5.6, 2.1, False)
 put("site_tent", -72.9, -917.8, WEST, joins=["worker.obj", "Worker_1.obj"])
 works += [("heap", geom.rect((-80.7, -959.6), (1, 0), 8.0, 5.0))] + [("tent leg", geom.rect((-72.9 + a, -917.8 + b), (1, 0), .3, .3)) for a in (-1.6, 1.6) for b in (-1.6, 1.6)]

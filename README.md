@@ -6,6 +6,19 @@ The airport as it was in August 2026: the runway extended to 2,200 m, the blue t
 
 There are no static aircraft: the stands are free for yours.
 
+## Screenshots
+
+Taken in X-Plane.
+
+![Terminal and old apron (the aircraft is not part of the scenery)](screenshots/01_terminal_from_the_apron.jpg)
+
+![Works on the new apron](screenshots/02_works_on_the_new_apron.jpg)
+
+| | |
+|---|---|
+| ![Threshold 17](screenshots/03_threshold_17.jpg)<br>Threshold 17 | ![Entrance of the terminal](screenshots/04_terminal_entrance.jpg)<br>Entrance of the terminal |
+| ![Hall with the check-in desks](screenshots/05_terminal_hall.jpg)<br>Hall with the check-in desks | ![Fire truck under its canopy](screenshots/06_fire_truck.jpg)<br>Fire truck under its canopy |
+
 ## Download
 
 | Simulator | File |
@@ -17,13 +30,13 @@ Each ZIP brings everything made for this scenery: buildings with their interiors
 
 ## New in version 1.1.0
 
-- **Works on the new apron.** Motor grader, roller, skid steer loader, four dump trucks, bulldozer, broom machine, forklift and pickup, with 16 workers: a surveyor, a flagman, one with a wheelbarrow, one sweeping and others. There are also a tent, cones, pallets, drums, a heap of base material and the ridge of dug soil behind the apron.
+- **Works on the new apron.** Motor grader, roller, skid steer loader, four dump trucks, wheel loader, broom machine, forklift and pickup, with 16 workers: a surveyor, a flagman, one with a wheelbarrow, one sweeping and others. There are also a tent, cones, pallets, drums, a heap of base material and the ridge of dug soil behind the apron.
 - **New apron as in August 2026.** The strip along its west side is not poured yet and shows its base, and taxiway B ends there.
 - **Own trees and hedges.** The two big mango trees of the lawn, the garden trees and the ixora hedges are modelled for this airport and replace those of the libraries.
 - **Fire truck** under its blue canopy.
 - **More details on the apron side:** radio mast, ground power unit under a blue tarpaulin, baggage carts, wheeled extinguisher and the current floodlights of the light masts.
 
-The state of the slab comes from an aerial of August 2026 and the kinds of machine from the official video of the works (April 2026). The broom machine and the forklift are a guess from the size of two things on the slab in that aerial. How many machines there were that day, and where each one stood, is assumed. They do not move. The backhoe loader of the video and the excavator of the satellite image are missing, because none of the four libraries has them.
+The state of the slab comes from an aerial of August 2026 and the kinds of machine from the official video of the works (April 2026), except three. The broom machine and the forklift are a guess from the size of two things on the slab in that aerial, and the wheel loader is the closest that the libraries have to the bulldozer of the video. How many machines there were that day, and where each one stood, is assumed. They do not move. The backhoe loader of the video and the excavator of the satellite image are missing, because none of the four libraries has them.
 
 ## Install
 
@@ -40,7 +53,7 @@ In X-Plane 11 the lamps light the ground at night only with HDR on. The `README.
 
 ## Status
 
-The first version loads in X-Plane 11 (24 December 2026). Version 1.1.0 passes every automatic check of the project, but nobody has reported a test of it yet, and no version has been tested in X-Plane 12. If something looks wrong, open an [issue](https://github.com/William19D/sktl-tolu-scenery/issues) with a screenshot and the file `Log.txt`.
+Version 1.1.0 passes every automatic check of the project and was opened in X-Plane on 25 December 2026: the screenshots above are from that test. There is no confirmed test in X-Plane 12 yet. If something looks wrong, open an [issue](https://github.com/William19D/sktl-tolu-scenery/issues) with a screenshot and the file `Log.txt`.
 
 ## What is in this repository
 
