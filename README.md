@@ -23,7 +23,7 @@ Each ZIP brings everything made for this scenery: buildings with their interiors
 - **Fire truck** under its blue canopy.
 - **More details on the apron side:** radio mast, ground power unit under a blue tarpaulin, baggage carts, wheeled extinguisher and the current floodlights of the light masts.
 
-The kinds of machine come from the official video of the works (2026) and the state of the slab from an aerial of August 2026. Which machine stood at each place that day is assumed. The excavator and the backhoe loader of the video are missing, because none of the four libraries has them.
+The state of the slab comes from an aerial of August 2026 and the kinds of machine from the official video of the works (April 2026). The broom machine and the forklift are a guess from the size of two things on the slab in that aerial. How many machines there were that day, and where each one stood, is assumed. They do not move. The backhoe loader of the video and the excavator of the satellite image are missing, because none of the four libraries has them.
 
 ## Install
 

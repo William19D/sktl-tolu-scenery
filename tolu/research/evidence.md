@@ -58,8 +58,8 @@ Plan axes: s along the runway (+s south, towards end 35), t to the west (+t towa
 | Four concrete posts and lamp pole behind the plant room | position 2, height 1 (V4 at 12:56) |
 | Notice of the plant room | white board with blue lines: its text cannot be read |
 | White tents, silver generator and trucks of Aug 2026 | belonged to the presidential visit: not modelled |
-| Works: what stands at each place | the kinds of machine are those of V3 and two trucks stand where V3 shows them; the rest is placed where work was left in August, and the things of the slab are read as pallets, drums, sweeper and forklift because of their length |
-| Works: look of the machines | that of the free libraries: blue dump truck and Volvo grader, where V3 shows white trucks and a Caterpillar. No library that this scenery needs has an excavator or a backhoe loader: left out |
+| Works: what stands at each place | the kinds of machine are those of V3, but not how many (V3: two graders and three dump trucks; here one and four), and two trucks stand where V3 shows them; the rest is placed where work was left in August, and the things of the slab are read as pallets, drums, sweeper and forklift because of their length |
+| Works: look of the machines | that of the free libraries: blue dump truck and Volvo grader, where V3 shows white trucks and a Caterpillar. The excavator of S1 and the backhoe loader of V3 are left out: no library that this scenery needs has them |
 | Works: bulldozer | V3 shows one at 0:00; its place at the end of the soil ridge is assumed, and so is its size (model of MisterX, never seen here): 6 x 3.2 m kept free |
 | Works: heap of base material | one like it in V3 at 0:31; its place at the north end of the strip is assumed |
 | Works: cones, crew | cones and the task of each worker are assumed; vests and number of people after V3 |

@@ -27,8 +27,8 @@ ASSUMED (no photo shows it)
 - The size of the marks of end 17, copied from end 35.
 - Stand 2 on the old apron.
 - Walls and heights of the houses nearby; their plan and roof come from satellite images.
-- The works: the kinds of machine come from the official video of 2026 and the state of the slab from an aerial of August 2026, but which machine stood at each place that day is assumed.
-  The machines are those of the free libraries (blue dump truck, Volvo grader). The excavator and the backhoe loader of the video are missing: no library of the list has them.
+- The works. The state of the slab comes from an aerial of August 2026 and the kinds of machine from the official video of April 2026. The broom machine and the forklift are a guess from the size of two things on the slab in that aerial. How many machines there were that day, and where each one stood, is assumed.
+  The machines are those of the free libraries (blue dump truck, Volvo grader) and they do not move. The backhoe loader of the video and the excavator of the satellite image are missing: no library of the list has them.
 - The runway has no lights: no document or photo shows them installed.
 
 ROADS
