@@ -5,7 +5,7 @@
  "city": "Tolú",
  "country": "Colombia",
  "creator": "El Eden Scenery",
- "version": "1.0.0",
+ "version": "1.1.0",
  "origin": {
   "lat": 9.50476363,
   "lon": -75.58406978,
@@ -73,6 +73,1304 @@
     180,
     312
    ]
+  ],
+  "raw_objects": [
+   {
+    "file": "objects/xplane/SKTL_Seto_Ixora_A.obj",
+    "ts": [
+     -150.6,
+     -1020.15
+    ],
+    "heading_true": 250.35,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Ixora_B.obj",
+    "ts": [
+     -148.817,
+     -1020.15
+    ],
+    "heading_true": 250.35,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Ixora_A.obj",
+    "ts": [
+     -147.033,
+     -1020.15
+    ],
+    "heading_true": 250.35,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Ixora_B.obj",
+    "ts": [
+     -145.25,
+     -1020.15
+    ],
+    "heading_true": 250.35,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Ixora_A.obj",
+    "ts": [
+     -143.467,
+     -1020.15
+    ],
+    "heading_true": 250.35,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Ixora_B.obj",
+    "ts": [
+     -141.683,
+     -1020.15
+    ],
+    "heading_true": 250.35,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Ixora_A.obj",
+    "ts": [
+     -150.6,
+     -1023.95
+    ],
+    "heading_true": 250.35,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Ixora_B.obj",
+    "ts": [
+     -148.817,
+     -1023.95
+    ],
+    "heading_true": 250.35,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Ixora_A.obj",
+    "ts": [
+     -147.033,
+     -1023.95
+    ],
+    "heading_true": 250.35,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Ixora_B.obj",
+    "ts": [
+     -145.25,
+     -1023.95
+    ],
+    "heading_true": 250.35,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Ixora_A.obj",
+    "ts": [
+     -143.467,
+     -1023.95
+    ],
+    "heading_true": 250.35,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Ixora_B.obj",
+    "ts": [
+     -141.683,
+     -1023.95
+    ],
+    "heading_true": 250.35,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Ixora_A.obj",
+    "ts": [
+     -150.6,
+     -1039.65
+    ],
+    "heading_true": 250.35,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Ixora_B.obj",
+    "ts": [
+     -148.817,
+     -1039.65
+    ],
+    "heading_true": 250.35,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Ixora_A.obj",
+    "ts": [
+     -147.033,
+     -1039.65
+    ],
+    "heading_true": 250.35,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Ixora_B.obj",
+    "ts": [
+     -145.25,
+     -1039.65
+    ],
+    "heading_true": 250.35,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Ixora_A.obj",
+    "ts": [
+     -143.467,
+     -1039.65
+    ],
+    "heading_true": 250.35,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Ixora_B.obj",
+    "ts": [
+     -141.683,
+     -1039.65
+    ],
+    "heading_true": 250.35,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Ixora_A.obj",
+    "ts": [
+     -150.6,
+     -1043.15
+    ],
+    "heading_true": 250.35,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Ixora_B.obj",
+    "ts": [
+     -148.817,
+     -1043.15
+    ],
+    "heading_true": 250.35,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Ixora_A.obj",
+    "ts": [
+     -147.033,
+     -1043.15
+    ],
+    "heading_true": 250.35,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Ixora_B.obj",
+    "ts": [
+     -145.25,
+     -1043.15
+    ],
+    "heading_true": 250.35,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Ixora_A.obj",
+    "ts": [
+     -143.467,
+     -1043.15
+    ],
+    "heading_true": 250.35,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Ixora_B.obj",
+    "ts": [
+     -141.683,
+     -1043.15
+    ],
+    "heading_true": 250.35,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Ixora_A.obj",
+    "ts": [
+     -150.6,
+     -1046.85
+    ],
+    "heading_true": 250.35,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Ixora_B.obj",
+    "ts": [
+     -148.817,
+     -1046.85
+    ],
+    "heading_true": 250.35,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Ixora_A.obj",
+    "ts": [
+     -147.033,
+     -1046.85
+    ],
+    "heading_true": 250.35,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Ixora_B.obj",
+    "ts": [
+     -145.25,
+     -1046.85
+    ],
+    "heading_true": 250.35,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Ixora_A.obj",
+    "ts": [
+     -143.467,
+     -1046.85
+    ],
+    "heading_true": 250.35,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Ixora_B.obj",
+    "ts": [
+     -141.683,
+     -1046.85
+    ],
+    "heading_true": 250.35,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Ixora_A.obj",
+    "ts": [
+     -150.6,
+     -1053.95
+    ],
+    "heading_true": 250.35,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Ixora_B.obj",
+    "ts": [
+     -148.817,
+     -1053.95
+    ],
+    "heading_true": 250.35,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Ixora_A.obj",
+    "ts": [
+     -147.033,
+     -1053.95
+    ],
+    "heading_true": 250.35,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Ixora_B.obj",
+    "ts": [
+     -145.25,
+     -1053.95
+    ],
+    "heading_true": 250.35,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Ixora_A.obj",
+    "ts": [
+     -143.467,
+     -1053.95
+    ],
+    "heading_true": 250.35,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Ixora_B.obj",
+    "ts": [
+     -141.683,
+     -1053.95
+    ],
+    "heading_true": 250.35,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Ixora_A.obj",
+    "ts": [
+     -150.6,
+     -1061.05
+    ],
+    "heading_true": 250.35,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Ixora_B.obj",
+    "ts": [
+     -148.817,
+     -1061.05
+    ],
+    "heading_true": 250.35,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Ixora_A.obj",
+    "ts": [
+     -147.033,
+     -1061.05
+    ],
+    "heading_true": 250.35,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Ixora_B.obj",
+    "ts": [
+     -145.25,
+     -1061.05
+    ],
+    "heading_true": 250.35,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Ixora_A.obj",
+    "ts": [
+     -143.467,
+     -1061.05
+    ],
+    "heading_true": 250.35,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Ixora_B.obj",
+    "ts": [
+     -141.683,
+     -1061.05
+    ],
+    "heading_true": 250.35,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Ixora_A.obj",
+    "ts": [
+     -150.6,
+     -1064.75
+    ],
+    "heading_true": 250.35,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Ixora_B.obj",
+    "ts": [
+     -148.817,
+     -1064.75
+    ],
+    "heading_true": 250.35,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Ixora_A.obj",
+    "ts": [
+     -147.033,
+     -1064.75
+    ],
+    "heading_true": 250.35,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Ixora_B.obj",
+    "ts": [
+     -145.25,
+     -1064.75
+    ],
+    "heading_true": 250.35,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Ixora_A.obj",
+    "ts": [
+     -143.467,
+     -1064.75
+    ],
+    "heading_true": 250.35,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Ixora_B.obj",
+    "ts": [
+     -141.683,
+     -1064.75
+    ],
+    "heading_true": 250.35,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Ixora_A.obj",
+    "ts": [
+     -142.0,
+     -1009.2
+    ],
+    "heading_true": 250.35,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Ixora_B.obj",
+    "ts": [
+     -140.0,
+     -1009.2
+    ],
+    "heading_true": 250.35,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Ixora_A.obj",
+    "ts": [
+     -139.55,
+     -1024.7
+    ],
+    "heading_true": 340.35,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Ixora_B.obj",
+    "ts": [
+     -139.55,
+     -1026.475
+    ],
+    "heading_true": 340.35,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Ixora_A.obj",
+    "ts": [
+     -139.55,
+     -1028.25
+    ],
+    "heading_true": 340.35,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Ixora_B.obj",
+    "ts": [
+     -139.55,
+     -1030.025
+    ],
+    "heading_true": 340.35,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Ixora_A.obj",
+    "ts": [
+     -139.55,
+     -1031.8
+    ],
+    "heading_true": 340.35,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Ixora_B.obj",
+    "ts": [
+     -139.55,
+     -1033.575
+    ],
+    "heading_true": 340.35,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Ixora_A.obj",
+    "ts": [
+     -139.55,
+     -1035.35
+    ],
+    "heading_true": 340.35,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Ixora_B.obj",
+    "ts": [
+     -139.55,
+     -1037.125
+    ],
+    "heading_true": 340.35,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Ixora_A.obj",
+    "ts": [
+     -139.55,
+     -1054.7
+    ],
+    "heading_true": 340.35,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Ixora_B.obj",
+    "ts": [
+     -139.55,
+     -1056.567
+    ],
+    "heading_true": 340.35,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Ixora_A.obj",
+    "ts": [
+     -139.55,
+     -1058.433
+    ],
+    "heading_true": 340.35,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Amarillo.obj",
+    "ts": [
+     -169.9,
+     -1074.5
+    ],
+    "heading_true": 275.52,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Amarillo.obj",
+    "ts": [
+     -168.24,
+     -1075.28
+    ],
+    "heading_true": 275.52,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Amarillo.obj",
+    "ts": [
+     -166.58,
+     -1076.06
+    ],
+    "heading_true": 275.52,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Amarillo.obj",
+    "ts": [
+     -164.92,
+     -1076.84
+    ],
+    "heading_true": 275.52,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Amarillo.obj",
+    "ts": [
+     -163.26,
+     -1077.62
+    ],
+    "heading_true": 275.52,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Amarillo.obj",
+    "ts": [
+     -161.6,
+     -1078.4
+    ],
+    "heading_true": 273.98,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Amarillo.obj",
+    "ts": [
+     -160.0,
+     -1079.1
+    ],
+    "heading_true": 273.98,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Amarillo.obj",
+    "ts": [
+     -158.4,
+     -1079.8
+    ],
+    "heading_true": 273.98,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Amarillo.obj",
+    "ts": [
+     -156.8,
+     -1080.5
+    ],
+    "heading_true": 273.98,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Amarillo.obj",
+    "ts": [
+     -155.2,
+     -1081.2
+    ],
+    "heading_true": 273.98,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Amarillo.obj",
+    "ts": [
+     -168.6,
+     -1069.6
+    ],
+    "heading_true": 250.35,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Amarillo.obj",
+    "ts": [
+     -166.65,
+     -1069.6
+    ],
+    "heading_true": 250.35,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Amarillo.obj",
+    "ts": [
+     -164.7,
+     -1069.6
+    ],
+    "heading_true": 250.35,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Amarillo.obj",
+    "ts": [
+     -162.75,
+     -1069.6
+    ],
+    "heading_true": 250.35,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Amarillo.obj",
+    "ts": [
+     -160.8,
+     -1069.6
+    ],
+    "heading_true": 250.35,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Amarillo.obj",
+    "ts": [
+     -158.85,
+     -1069.6
+    ],
+    "heading_true": 250.35,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Amarillo.obj",
+    "ts": [
+     -156.9,
+     -1069.6
+    ],
+    "heading_true": 250.35,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Amarillo.obj",
+    "ts": [
+     -154.95,
+     -1069.6
+    ],
+    "heading_true": 250.35,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Amarillo.obj",
+    "ts": [
+     -201.8,
+     -1070.0
+    ],
+    "heading_true": 266.3,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Amarillo.obj",
+    "ts": [
+     -199.933,
+     -1070.533
+    ],
+    "heading_true": 266.3,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Amarillo.obj",
+    "ts": [
+     -198.067,
+     -1071.067
+    ],
+    "heading_true": 266.3,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Amarillo.obj",
+    "ts": [
+     -196.2,
+     -1071.6
+    ],
+    "heading_true": 266.3,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Amarillo.obj",
+    "ts": [
+     -194.333,
+     -1072.133
+    ],
+    "heading_true": 266.3,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Seto_Amarillo.obj",
+    "ts": [
+     -192.467,
+     -1072.667
+    ],
+    "heading_true": 266.3,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Bomberos.obj",
+    "ts": [
+     -150.35,
+     -1011.65
+    ],
+    "heading_true": 250.35,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Bomberos_vidrio.obj",
+    "ts": [
+     -150.35,
+     -1011.65
+    ],
+    "heading_true": 250.35,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Mango_Norte.obj",
+    "ts": [
+     -147.8,
+     -1068.0
+    ],
+    "heading_true": 160.35,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Mango_Sur.obj",
+    "ts": [
+     -146.9,
+     -1033.4
+    ],
+    "heading_true": 160.35,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Arbolito.obj",
+    "ts": [
+     -151.1,
+     -1057.7
+    ],
+    "heading_true": 20,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Arbusto.obj",
+    "ts": [
+     -146.7,
+     -1018.5
+    ],
+    "heading_true": 75,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Mango_Joven.obj",
+    "ts": [
+     -181.6,
+     -1011.6
+    ],
+    "heading_true": 40,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Laurel.obj",
+    "ts": [
+     -186.0,
+     -1035.4
+    ],
+    "heading_true": 130,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Mango_Joven.obj",
+    "ts": [
+     -199.0,
+     -1028.6
+    ],
+    "heading_true": 200,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Jardin_Alto.obj",
+    "ts": [
+     -203.4,
+     -1034.4
+    ],
+    "heading_true": 300,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Laurel.obj",
+    "ts": [
+     -198.6,
+     -1011.0
+    ],
+    "heading_true": 15,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Jardin_Ancho.obj",
+    "ts": [
+     -207.4,
+     -1019.4
+    ],
+    "heading_true": 65,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Mango_Joven.obj",
+    "ts": [
+     -190.2,
+     -1007.4
+    ],
+    "heading_true": 285,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Laurel.obj",
+    "ts": [
+     -187.0,
+     -1086.2
+    ],
+    "heading_true": 95,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Laurel.obj",
+    "ts": [
+     -163.4,
+     -1104.4
+    ],
+    "heading_true": 220,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Sombrilla_A.obj",
+    "ts": [
+     -214.6,
+     -1046.0
+    ],
+    "heading_true": 10,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Sombrilla_B.obj",
+    "ts": [
+     -215.4,
+     -1055.8
+    ],
+    "heading_true": 150,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Sombrilla_A.obj",
+    "ts": [
+     -215.0,
+     -1066.2
+    ],
+    "heading_true": 235,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Mango_Joven.obj",
+    "ts": [
+     -207.6,
+     -1074.2
+    ],
+    "heading_true": 325,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Jardin_Ancho.obj",
+    "ts": [
+     -161.4,
+     -988.6
+    ],
+    "heading_true": 180,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Jardin_Alto.obj",
+    "ts": [
+     -165.6,
+     -980.8
+    ],
+    "heading_true": 80,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Laurel.obj",
+    "ts": [
+     -157.0,
+     -978.6
+    ],
+    "heading_true": 250,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   },
+   {
+    "file": "objects/xplane/SKTL_Arbusto.obj",
+    "ts": [
+     -153.2,
+     -987.6
+    ],
+    "heading_true": 0,
+    "sims": [
+     "xp11",
+     "xp12"
+    ]
+   }
   ]
  },
  "runways": [
@@ -2454,8 +3752,8 @@
    "surface": "asphalt",
    "outline": [
     [
-     -79.0,
-     -883
+     -73.4,
+     -883.2
     ],
     [
      -22.3,
@@ -2474,31 +3772,23 @@
      -922.8
     ],
     [
-     -69.5,
+     -70.0,
      -922.0
     ],
     [
-     -73.0,
-     -924.5
+     -72.6,
+     -920.6
     ],
     [
-     -74.6,
-     -930
-    ],
-    [
-     -75.4,
-     -977.5
-    ],
-    [
-     -79.0,
-     -977.5
+     -73.4,
+     -917.8
     ]
    ],
    "holes": []
   },
   {
    "name": "Plataforma nueva",
-   "use": "apron",
+   "use": "shoulder",
    "surface": "concrete",
    "outline": [
     [
@@ -2506,8 +3796,40 @@
      -882.5
     ],
     [
-     -78.0,
+     -75.0,
      -882.5
+    ],
+    [
+     -75.0,
+     -898.6
+    ],
+    [
+     -78.4,
+     -899.0
+    ],
+    [
+     -81.0,
+     -900.0
+    ],
+    [
+     -83.2,
+     -901.7
+    ],
+    [
+     -84.8,
+     -904.2
+    ],
+    [
+     -85.5,
+     -907.5
+    ],
+    [
+     -85.5,
+     -965.5
+    ],
+    [
+     -78.0,
+     -965.5
     ],
     [
      -78.0,
@@ -2529,6 +3851,325 @@
     230,
     0.42
    ],
+   "level": 4,
+   "axis_true": 160.35
+  },
+  {
+   "name": "Base sin fundir",
+   "use": "shoulder",
+   "surface": "gravel",
+   "outline": [
+    [
+     -76.9,
+     -966.6
+    ],
+    [
+     -76.28,
+     -962.47
+    ],
+    [
+     -76.08,
+     -958.32
+    ],
+    [
+     -76.0,
+     -954.15
+    ],
+    [
+     -75.8,
+     -950
+    ],
+    [
+     -75.78,
+     -946.0
+    ],
+    [
+     -75.25,
+     -942.01
+    ],
+    [
+     -75.08,
+     -938.01
+    ],
+    [
+     -75.2,
+     -934
+    ],
+    [
+     -74.54,
+     -928.82
+    ],
+    [
+     -74.2,
+     -923.6
+    ],
+    [
+     -71.9,
+     -921.2
+    ],
+    [
+     -71.9,
+     -883.4
+    ],
+    [
+     -87.6,
+     -883.4
+    ],
+    [
+     -87.6,
+     -966.6
+    ]
+   ],
+   "holes": [],
+   "tint": [
+    166,
+    162,
+    160,
+    0.5
+   ],
+   "fade": 1.4,
+   "level": 2,
+   "axis_true": 160.35
+  },
+  {
+   "name": "Base humeda",
+   "use": "shoulder",
+   "surface": "gravel",
+   "outline": [
+    [
+     -82.7,
+     -964.6
+    ],
+    [
+     -82.8,
+     -961.51
+    ],
+    [
+     -82.51,
+     -958.41
+    ],
+    [
+     -82.75,
+     -955.32
+    ],
+    [
+     -82.7,
+     -952.22
+    ],
+    [
+     -82.45,
+     -949.13
+    ],
+    [
+     -82.61,
+     -946.04
+    ],
+    [
+     -82.55,
+     -942.94
+    ],
+    [
+     -82.52,
+     -939.85
+    ],
+    [
+     -82.76,
+     -936.75
+    ],
+    [
+     -82.34,
+     -933.66
+    ],
+    [
+     -82.29,
+     -930.57
+    ],
+    [
+     -82.68,
+     -927.47
+    ],
+    [
+     -82.43,
+     -924.38
+    ],
+    [
+     -82.32,
+     -921.28
+    ],
+    [
+     -82.36,
+     -918.19
+    ],
+    [
+     -82.36,
+     -915.09
+    ],
+    [
+     -82.4,
+     -912
+    ],
+    [
+     -81.8,
+     -907.6
+    ],
+    [
+     -80.4,
+     -904.6
+    ],
+    [
+     -77.9,
+     -902.4
+    ],
+    [
+     -77.6,
+     -898.0
+    ],
+    [
+     -87.0,
+     -898.0
+    ],
+    [
+     -87.0,
+     -964.6
+    ]
+   ],
+   "holes": [],
+   "tint": [
+    116,
+    113,
+    112,
+    0.6
+   ],
+   "level": 3,
+   "axis_true": 160.35
+  },
+  {
+   "name": "Tierra sobrante sur",
+   "use": "shoulder",
+   "surface": "dirt",
+   "outline": [
+    [
+     -164.0,
+     -884.0
+    ],
+    [
+     -67.0,
+     -884.0
+    ],
+    [
+     -67.0,
+     -872.6
+    ],
+    [
+     -68.0,
+     -872.6
+    ],
+    [
+     -72.18,
+     -872.79
+    ],
+    [
+     -76.18,
+     -871.31
+    ],
+    [
+     -80.29,
+     -870.87
+    ],
+    [
+     -84.46,
+     -870.94
+    ],
+    [
+     -88.56,
+     -870.44
+    ],
+    [
+     -92.73,
+     -870.56
+    ],
+    [
+     -96.83,
+     -869.96
+    ],
+    [
+     -100.87,
+     -868.84
+    ],
+    [
+     -105.0,
+     -868.6
+    ],
+    [
+     -107.63,
+     -870.97
+    ],
+    [
+     -110.0,
+     -873.6
+    ],
+    [
+     -114.43,
+     -873.9
+    ],
+    [
+     -118.85,
+     -874.05
+    ],
+    [
+     -123.29,
+     -873.31
+    ],
+    [
+     -127.71,
+     -873.9
+    ],
+    [
+     -132.14,
+     -874.04
+    ],
+    [
+     -136.57,
+     -873.89
+    ],
+    [
+     -141.0,
+     -873.8
+    ],
+    [
+     -143.39,
+     -871.57
+    ],
+    [
+     -146.0,
+     -869.6
+    ],
+    [
+     -150.64,
+     -870.11
+    ],
+    [
+     -155.29,
+     -870.18
+    ],
+    [
+     -159.96,
+     -869.68
+    ],
+    [
+     -164.6,
+     -870.2
+    ]
+   ],
+   "holes": [],
+   "tint": [
+    136,
+    123,
+    98,
+    0.75
+   ],
+   "fade": 1.8,
+   "level": 1,
    "axis_true": 160.35
   },
   {
@@ -2593,8 +4234,7 @@
     150,
     0.34
    ],
-   "axis_true": 160.35,
-   "edge_line": true
+   "axis_true": 160.35
   },
   {
    "name": "Anden sur",
@@ -15665,686 +17305,6 @@
    "heading_true": 250.35
   },
   {
-   "model": "hedge_ixora",
-   "ts": [
-    -150.6,
-    -1020.15
-   ],
-   "heading_true": 250.35
-  },
-  {
-   "model": "hedge_ixora",
-   "ts": [
-    -148.817,
-    -1020.15
-   ],
-   "heading_true": 250.35
-  },
-  {
-   "model": "hedge_ixora",
-   "ts": [
-    -147.033,
-    -1020.15
-   ],
-   "heading_true": 250.35
-  },
-  {
-   "model": "hedge_ixora",
-   "ts": [
-    -145.25,
-    -1020.15
-   ],
-   "heading_true": 250.35
-  },
-  {
-   "model": "hedge_ixora",
-   "ts": [
-    -143.467,
-    -1020.15
-   ],
-   "heading_true": 250.35
-  },
-  {
-   "model": "hedge_ixora",
-   "ts": [
-    -141.683,
-    -1020.15
-   ],
-   "heading_true": 250.35
-  },
-  {
-   "model": "hedge_ixora",
-   "ts": [
-    -150.6,
-    -1023.95
-   ],
-   "heading_true": 250.35
-  },
-  {
-   "model": "hedge_ixora",
-   "ts": [
-    -148.817,
-    -1023.95
-   ],
-   "heading_true": 250.35
-  },
-  {
-   "model": "hedge_ixora",
-   "ts": [
-    -147.033,
-    -1023.95
-   ],
-   "heading_true": 250.35
-  },
-  {
-   "model": "hedge_ixora",
-   "ts": [
-    -145.25,
-    -1023.95
-   ],
-   "heading_true": 250.35
-  },
-  {
-   "model": "hedge_ixora",
-   "ts": [
-    -143.467,
-    -1023.95
-   ],
-   "heading_true": 250.35
-  },
-  {
-   "model": "hedge_ixora",
-   "ts": [
-    -141.683,
-    -1023.95
-   ],
-   "heading_true": 250.35
-  },
-  {
-   "model": "hedge_ixora",
-   "ts": [
-    -150.6,
-    -1039.65
-   ],
-   "heading_true": 250.35
-  },
-  {
-   "model": "hedge_ixora",
-   "ts": [
-    -148.817,
-    -1039.65
-   ],
-   "heading_true": 250.35
-  },
-  {
-   "model": "hedge_ixora",
-   "ts": [
-    -147.033,
-    -1039.65
-   ],
-   "heading_true": 250.35
-  },
-  {
-   "model": "hedge_ixora",
-   "ts": [
-    -145.25,
-    -1039.65
-   ],
-   "heading_true": 250.35
-  },
-  {
-   "model": "hedge_ixora",
-   "ts": [
-    -143.467,
-    -1039.65
-   ],
-   "heading_true": 250.35
-  },
-  {
-   "model": "hedge_ixora",
-   "ts": [
-    -141.683,
-    -1039.65
-   ],
-   "heading_true": 250.35
-  },
-  {
-   "model": "hedge_ixora",
-   "ts": [
-    -150.6,
-    -1043.15
-   ],
-   "heading_true": 250.35
-  },
-  {
-   "model": "hedge_ixora",
-   "ts": [
-    -148.817,
-    -1043.15
-   ],
-   "heading_true": 250.35
-  },
-  {
-   "model": "hedge_ixora",
-   "ts": [
-    -147.033,
-    -1043.15
-   ],
-   "heading_true": 250.35
-  },
-  {
-   "model": "hedge_ixora",
-   "ts": [
-    -145.25,
-    -1043.15
-   ],
-   "heading_true": 250.35
-  },
-  {
-   "model": "hedge_ixora",
-   "ts": [
-    -143.467,
-    -1043.15
-   ],
-   "heading_true": 250.35
-  },
-  {
-   "model": "hedge_ixora",
-   "ts": [
-    -141.683,
-    -1043.15
-   ],
-   "heading_true": 250.35
-  },
-  {
-   "model": "hedge_ixora",
-   "ts": [
-    -150.6,
-    -1046.85
-   ],
-   "heading_true": 250.35
-  },
-  {
-   "model": "hedge_ixora",
-   "ts": [
-    -148.817,
-    -1046.85
-   ],
-   "heading_true": 250.35
-  },
-  {
-   "model": "hedge_ixora",
-   "ts": [
-    -147.033,
-    -1046.85
-   ],
-   "heading_true": 250.35
-  },
-  {
-   "model": "hedge_ixora",
-   "ts": [
-    -145.25,
-    -1046.85
-   ],
-   "heading_true": 250.35
-  },
-  {
-   "model": "hedge_ixora",
-   "ts": [
-    -143.467,
-    -1046.85
-   ],
-   "heading_true": 250.35
-  },
-  {
-   "model": "hedge_ixora",
-   "ts": [
-    -141.683,
-    -1046.85
-   ],
-   "heading_true": 250.35
-  },
-  {
-   "model": "hedge_ixora",
-   "ts": [
-    -150.6,
-    -1053.95
-   ],
-   "heading_true": 250.35
-  },
-  {
-   "model": "hedge_ixora",
-   "ts": [
-    -148.817,
-    -1053.95
-   ],
-   "heading_true": 250.35
-  },
-  {
-   "model": "hedge_ixora",
-   "ts": [
-    -147.033,
-    -1053.95
-   ],
-   "heading_true": 250.35
-  },
-  {
-   "model": "hedge_ixora",
-   "ts": [
-    -145.25,
-    -1053.95
-   ],
-   "heading_true": 250.35
-  },
-  {
-   "model": "hedge_ixora",
-   "ts": [
-    -143.467,
-    -1053.95
-   ],
-   "heading_true": 250.35
-  },
-  {
-   "model": "hedge_ixora",
-   "ts": [
-    -141.683,
-    -1053.95
-   ],
-   "heading_true": 250.35
-  },
-  {
-   "model": "hedge_ixora",
-   "ts": [
-    -150.6,
-    -1061.05
-   ],
-   "heading_true": 250.35
-  },
-  {
-   "model": "hedge_ixora",
-   "ts": [
-    -148.817,
-    -1061.05
-   ],
-   "heading_true": 250.35
-  },
-  {
-   "model": "hedge_ixora",
-   "ts": [
-    -147.033,
-    -1061.05
-   ],
-   "heading_true": 250.35
-  },
-  {
-   "model": "hedge_ixora",
-   "ts": [
-    -145.25,
-    -1061.05
-   ],
-   "heading_true": 250.35
-  },
-  {
-   "model": "hedge_ixora",
-   "ts": [
-    -143.467,
-    -1061.05
-   ],
-   "heading_true": 250.35
-  },
-  {
-   "model": "hedge_ixora",
-   "ts": [
-    -141.683,
-    -1061.05
-   ],
-   "heading_true": 250.35
-  },
-  {
-   "model": "hedge_ixora",
-   "ts": [
-    -150.6,
-    -1064.75
-   ],
-   "heading_true": 250.35
-  },
-  {
-   "model": "hedge_ixora",
-   "ts": [
-    -148.817,
-    -1064.75
-   ],
-   "heading_true": 250.35
-  },
-  {
-   "model": "hedge_ixora",
-   "ts": [
-    -147.033,
-    -1064.75
-   ],
-   "heading_true": 250.35
-  },
-  {
-   "model": "hedge_ixora",
-   "ts": [
-    -145.25,
-    -1064.75
-   ],
-   "heading_true": 250.35
-  },
-  {
-   "model": "hedge_ixora",
-   "ts": [
-    -143.467,
-    -1064.75
-   ],
-   "heading_true": 250.35
-  },
-  {
-   "model": "hedge_ixora",
-   "ts": [
-    -141.683,
-    -1064.75
-   ],
-   "heading_true": 250.35
-  },
-  {
-   "model": "hedge_ixora",
-   "ts": [
-    -142.0,
-    -1009.2
-   ],
-   "heading_true": 250.35
-  },
-  {
-   "model": "hedge_ixora",
-   "ts": [
-    -140.0,
-    -1009.2
-   ],
-   "heading_true": 250.35
-  },
-  {
-   "model": "hedge_ixora",
-   "ts": [
-    -139.55,
-    -1024.7
-   ],
-   "heading_true": 340.35
-  },
-  {
-   "model": "hedge_ixora",
-   "ts": [
-    -139.55,
-    -1026.475
-   ],
-   "heading_true": 340.35
-  },
-  {
-   "model": "hedge_ixora",
-   "ts": [
-    -139.55,
-    -1028.25
-   ],
-   "heading_true": 340.35
-  },
-  {
-   "model": "hedge_ixora",
-   "ts": [
-    -139.55,
-    -1030.025
-   ],
-   "heading_true": 340.35
-  },
-  {
-   "model": "hedge_ixora",
-   "ts": [
-    -139.55,
-    -1031.8
-   ],
-   "heading_true": 340.35
-  },
-  {
-   "model": "hedge_ixora",
-   "ts": [
-    -139.55,
-    -1033.575
-   ],
-   "heading_true": 340.35
-  },
-  {
-   "model": "hedge_ixora",
-   "ts": [
-    -139.55,
-    -1035.35
-   ],
-   "heading_true": 340.35
-  },
-  {
-   "model": "hedge_ixora",
-   "ts": [
-    -139.55,
-    -1037.125
-   ],
-   "heading_true": 340.35
-  },
-  {
-   "model": "hedge_ixora",
-   "ts": [
-    -139.55,
-    -1054.7
-   ],
-   "heading_true": 340.35
-  },
-  {
-   "model": "hedge_ixora",
-   "ts": [
-    -139.55,
-    -1056.567
-   ],
-   "heading_true": 340.35
-  },
-  {
-   "model": "hedge_ixora",
-   "ts": [
-    -139.55,
-    -1058.433
-   ],
-   "heading_true": 340.35
-  },
-  {
-   "model": "hedge_yellow",
-   "ts": [
-    -169.9,
-    -1074.5
-   ],
-   "heading_true": 275.52
-  },
-  {
-   "model": "hedge_yellow",
-   "ts": [
-    -168.24,
-    -1075.28
-   ],
-   "heading_true": 275.52
-  },
-  {
-   "model": "hedge_yellow",
-   "ts": [
-    -166.58,
-    -1076.06
-   ],
-   "heading_true": 275.52
-  },
-  {
-   "model": "hedge_yellow",
-   "ts": [
-    -164.92,
-    -1076.84
-   ],
-   "heading_true": 275.52
-  },
-  {
-   "model": "hedge_yellow",
-   "ts": [
-    -163.26,
-    -1077.62
-   ],
-   "heading_true": 275.52
-  },
-  {
-   "model": "hedge_yellow",
-   "ts": [
-    -161.6,
-    -1078.4
-   ],
-   "heading_true": 273.98
-  },
-  {
-   "model": "hedge_yellow",
-   "ts": [
-    -160.0,
-    -1079.1
-   ],
-   "heading_true": 273.98
-  },
-  {
-   "model": "hedge_yellow",
-   "ts": [
-    -158.4,
-    -1079.8
-   ],
-   "heading_true": 273.98
-  },
-  {
-   "model": "hedge_yellow",
-   "ts": [
-    -156.8,
-    -1080.5
-   ],
-   "heading_true": 273.98
-  },
-  {
-   "model": "hedge_yellow",
-   "ts": [
-    -155.2,
-    -1081.2
-   ],
-   "heading_true": 273.98
-  },
-  {
-   "model": "hedge_yellow",
-   "ts": [
-    -168.6,
-    -1069.6
-   ],
-   "heading_true": 250.35
-  },
-  {
-   "model": "hedge_yellow",
-   "ts": [
-    -166.65,
-    -1069.6
-   ],
-   "heading_true": 250.35
-  },
-  {
-   "model": "hedge_yellow",
-   "ts": [
-    -164.7,
-    -1069.6
-   ],
-   "heading_true": 250.35
-  },
-  {
-   "model": "hedge_yellow",
-   "ts": [
-    -162.75,
-    -1069.6
-   ],
-   "heading_true": 250.35
-  },
-  {
-   "model": "hedge_yellow",
-   "ts": [
-    -160.8,
-    -1069.6
-   ],
-   "heading_true": 250.35
-  },
-  {
-   "model": "hedge_yellow",
-   "ts": [
-    -158.85,
-    -1069.6
-   ],
-   "heading_true": 250.35
-  },
-  {
-   "model": "hedge_yellow",
-   "ts": [
-    -156.9,
-    -1069.6
-   ],
-   "heading_true": 250.35
-  },
-  {
-   "model": "hedge_yellow",
-   "ts": [
-    -154.95,
-    -1069.6
-   ],
-   "heading_true": 250.35
-  },
-  {
-   "model": "hedge_yellow",
-   "ts": [
-    -201.8,
-    -1070.0
-   ],
-   "heading_true": 266.3
-  },
-  {
-   "model": "hedge_yellow",
-   "ts": [
-    -199.933,
-    -1070.533
-   ],
-   "heading_true": 266.3
-  },
-  {
-   "model": "hedge_yellow",
-   "ts": [
-    -198.067,
-    -1071.067
-   ],
-   "heading_true": 266.3
-  },
-  {
-   "model": "hedge_yellow",
-   "ts": [
-    -196.2,
-    -1071.6
-   ],
-   "heading_true": 266.3
-  },
-  {
-   "model": "hedge_yellow",
-   "ts": [
-    -194.333,
-    -1072.133
-   ],
-   "heading_true": 266.3
-  },
-  {
-   "model": "hedge_yellow",
-   "ts": [
-    -192.467,
-    -1072.667
-   ],
-   "heading_true": 266.3
-  },
-  {
    "model": "bush_silver",
    "ts": [
     -164.6,
@@ -16769,28 +17729,12 @@
    "heading_true": 248.06
   },
   {
-   "model": "baggage_bars",
-   "ts": [
-    -147.2,
-    -1052.4
-   ],
-   "heading_true": 249.2
-  },
-  {
    "model": "trolley_flat",
    "ts": [
     -142.8,
     -1062.9
    ],
    "heading_true": 247.49
-  },
-  {
-   "model": "trolley_flat",
-   "ts": [
-    -146.4,
-    -1063.1
-   ],
-   "heading_true": 252.07
   },
   {
    "model": "cone",
@@ -16803,8 +17747,8 @@
   {
    "model": "cone",
    "ts": [
-    -138.3,
-    -1046.3
+    -138.2,
+    -1040.4
    ],
    "heading_true": 36
   },
@@ -16812,17 +17756,121 @@
    "model": "cone",
    "ts": [
     -138.2,
-    -1040.4
+    -1025.2
    ],
    "heading_true": 62
   },
   {
    "model": "cone",
    "ts": [
-    -138.2,
-    -1025.2
+    -137.4,
+    -1024.1
    ],
    "heading_true": 286
+  },
+  {
+   "model": "radio_mast",
+   "ts": [
+    -147.5,
+    -1083.0
+   ],
+   "heading_true": 250.35
+  },
+  {
+   "model": "gpu_tarp",
+   "ts": [
+    -134.8,
+    -1064.8
+   ],
+   "heading_true": 162.64
+  },
+  {
+   "model": "cone_stack",
+   "ts": [
+    -138.95,
+    -1046.35
+   ],
+   "heading_true": 250.35
+  },
+  {
+   "model": "trolley_long",
+   "ts": [
+    -146.6,
+    -1063.1
+   ],
+   "heading_true": 252.07
+  },
+  {
+   "model": "cage_cart",
+   "ts": [
+    -147.4,
+    -1052.3
+   ],
+   "heading_true": 249.2
+  },
+  {
+   "model": "extinguisher_wheeled",
+   "ts": [
+    -155.68,
+    -1039.95
+   ],
+   "heading_true": 250.35
+  },
+  {
+   "model": "stool_white",
+   "ts": [
+    -155.35,
+    -1039.3
+   ],
+   "heading_true": 258.35
+  },
+  {
+   "model": "desk_blue",
+   "ts": [
+    -155.68,
+    -1043.6
+   ],
+   "heading_true": 250.35
+  },
+  {
+   "model": "post_tall",
+   "ts": [
+    -152.5,
+    -1100.0
+   ],
+   "heading_true": 250.35
+  },
+  {
+   "model": "post_tall",
+   "ts": [
+    -155.2,
+    -1100.0
+   ],
+   "heading_true": 250.35
+  },
+  {
+   "model": "post_tall",
+   "ts": [
+    -156.3,
+    -1100.0
+   ],
+   "heading_true": 250.35
+  },
+  {
+   "model": "post_tall",
+   "ts": [
+    -159.3,
+    -1100.0
+   ],
+   "heading_true": 250.35
+  },
+  {
+   "model": "bollard_hazard",
+   "ts": [
+    -107.6,
+    -1072.0
+   ],
+   "heading_true": 250.35
   },
   {
    "model": "house_large",
@@ -16871,6 +17919,220 @@
     -660.0
    ],
    "heading_true": 141.92
+  },
+  {
+   "model": "heap_base",
+   "ts": [
+    -80.7,
+    -959.6
+   ],
+   "heading_true": 340.35
+  },
+  {
+   "model": "site_tent",
+   "ts": [
+    -72.9,
+    -917.8
+   ],
+   "heading_true": 250.35,
+   "joins": [
+    "worker.obj",
+    "Worker_1.obj"
+   ]
+  },
+  {
+   "model": "earth_ridge_a",
+   "ts": [
+    -158.4,
+    -875.9
+   ],
+   "heading_true": 252.07,
+   "joins": [
+    "earth_ridge_a",
+    "earth_ridge_b",
+    "earth_ridge_c"
+   ]
+  },
+  {
+   "model": "earth_ridge_b",
+   "ts": [
+    -150.3,
+    -875.6
+   ],
+   "heading_true": 70.35,
+   "joins": [
+    "earth_ridge_a",
+    "earth_ridge_b",
+    "earth_ridge_c"
+   ]
+  },
+  {
+   "model": "earth_ridge_c",
+   "ts": [
+    -141.9,
+    -877.9
+   ],
+   "heading_true": 248.63,
+   "joins": [
+    "earth_ridge_a",
+    "earth_ridge_b",
+    "earth_ridge_c"
+   ]
+  },
+  {
+   "model": "earth_ridge_c",
+   "ts": [
+    -133.5,
+    -878.3
+   ],
+   "heading_true": 72.07,
+   "joins": [
+    "earth_ridge_a",
+    "earth_ridge_b",
+    "earth_ridge_c"
+   ]
+  },
+  {
+   "model": "earth_ridge_c",
+   "ts": [
+    -125.1,
+    -877.9
+   ],
+   "heading_true": 250.35,
+   "joins": [
+    "earth_ridge_a",
+    "earth_ridge_b",
+    "earth_ridge_c"
+   ]
+  },
+  {
+   "model": "earth_ridge_c",
+   "ts": [
+    -116.7,
+    -878.2
+   ],
+   "heading_true": 68.63,
+   "joins": [
+    "earth_ridge_a",
+    "earth_ridge_b",
+    "earth_ridge_c"
+   ]
+  },
+  {
+   "model": "earth_ridge_a",
+   "ts": [
+    -108.6,
+    -876.6
+   ],
+   "heading_true": 252.07,
+   "joins": [
+    "earth_ridge_a",
+    "earth_ridge_b",
+    "earth_ridge_c"
+   ]
+  },
+  {
+   "model": "earth_ridge_b",
+   "ts": [
+    -100.4,
+    -875.5
+   ],
+   "heading_true": 70.35,
+   "joins": [
+    "earth_ridge_a",
+    "earth_ridge_b",
+    "earth_ridge_c"
+   ]
+  },
+  {
+   "model": "earth_ridge_a",
+   "ts": [
+    -92.2,
+    -875.9
+   ],
+   "heading_true": 248.63,
+   "joins": [
+    "earth_ridge_a",
+    "earth_ridge_b",
+    "earth_ridge_c"
+   ]
+  },
+  {
+   "model": "earth_ridge_b",
+   "ts": [
+    -84.0,
+    -875.5
+   ],
+   "heading_true": 72.07,
+   "joins": [
+    "earth_ridge_a",
+    "earth_ridge_b",
+    "earth_ridge_c"
+   ]
+  },
+  {
+   "model": "cone",
+   "ts": [
+    -86.0,
+    -928.4
+   ],
+   "heading_true": 209.2
+  },
+  {
+   "model": "cone",
+   "ts": [
+    -86.0,
+    -934.6
+   ],
+   "heading_true": 339.8
+  },
+  {
+   "model": "cone",
+   "ts": [
+    -86.0,
+    -940.8
+   ],
+   "heading_true": 110.4
+  },
+  {
+   "model": "cone",
+   "ts": [
+    -86.0,
+    -947.0
+   ],
+   "heading_true": 241.0
+  },
+  {
+   "model": "cone",
+   "ts": [
+    -86.0,
+    -953.2
+   ],
+   "heading_true": 11.6
+  },
+  {
+   "model": "cone",
+   "ts": [
+    -65.6,
+    -903.6
+   ],
+   "heading_true": 349.2
+  },
+  {
+   "model": "cone",
+   "ts": [
+    -65.6,
+    -908.6
+   ],
+   "heading_true": 84.2
+  },
+  {
+   "model": "cone",
+   "ts": [
+    -65.6,
+    -913.6
+   ],
+   "heading_true": 179.2
   }
  ],
  "library_objects": [
@@ -23635,220 +24897,28 @@
    "heading_true": 152
   },
   {
-   "path": "opensceneryx/objects/vegetation/ficus/2/10m.obj",
-   "ts": [
-    -147.2,
-    -1031.4
-   ],
-   "heading_true": 243
-  },
-  {
-   "path": "opensceneryx/objects/vegetation/ficus/3/7m.obj",
-   "ts": [
-    -148.3,
-    -1026.6
-   ],
-   "heading_true": 286
-  },
-  {
-   "path": "opensceneryx/objects/vegetation/ficus/3/7m.obj",
-   "ts": [
-    -146.6,
-    -1035.8
-   ],
-   "heading_true": 198
-  },
-  {
-   "path": "opensceneryx/objects/vegetation/ficus/2/10m.obj",
-   "ts": [
-    -146.0,
-    -1066.9
-   ],
-   "heading_true": 102
-  },
-  {
-   "path": "opensceneryx/objects/vegetation/ficus/2/10m.obj",
-   "ts": [
-    -148.6,
-    -1073.6
-   ],
-   "heading_true": 174
-  },
-  {
-   "path": "opensceneryx/objects/vegetation/ficus/2/12m.obj",
-   "ts": [
-    -182.6,
-    -1013.2
-   ],
-   "heading_true": 74
-  },
-  {
-   "path": "opensceneryx/objects/vegetation/ficus/3/7m.obj",
-   "ts": [
-    -184.0,
-    -1009.4
-   ],
-   "heading_true": 274
-  },
-  {
-   "path": "opensceneryx/objects/vegetation/ficus/2/10m.obj",
-   "ts": [
-    -185.9,
-    -1036.2
-   ],
-   "heading_true": 209
-  },
-  {
-   "path": "opensceneryx/objects/vegetation/ficus/2/12m.obj",
-   "ts": [
-    -196.8,
-    -1025.6
-   ],
-   "heading_true": 149
-  },
-  {
-   "path": "opensceneryx/objects/vegetation/ficus/2/13m.obj",
-   "ts": [
-    -199.0,
-    -1033.0
-   ],
-   "heading_true": 186
-  },
-  {
-   "path": "opensceneryx/objects/vegetation/ficus/2/13m.obj",
-   "ts": [
-    -198.6,
-    -1012.0
-   ],
-   "heading_true": 231
-  },
-  {
-   "path": "opensceneryx/objects/vegetation/ficus/1/15m.obj",
-   "ts": [
-    -205.0,
-    -1021.0
-   ],
-   "heading_true": 256
-  },
-  {
-   "path": "opensceneryx/objects/vegetation/ficus/2/14m.obj",
-   "ts": [
-    -207.0,
-    -1034.0
-   ],
-   "heading_true": 197
-  },
-  {
-   "path": "opensceneryx/objects/vegetation/ficus/2/12m.obj",
-   "ts": [
-    -190.0,
-    -1008.5
-   ],
-   "heading_true": 162
-  },
-  {
-   "path": "opensceneryx/objects/vegetation/ficus/2/11m.obj",
-   "ts": [
-    -188.0,
-    -1086.2
-   ],
-   "heading_true": 248
-  },
-  {
-   "path": "opensceneryx/objects/vegetation/ficus/2/10m.obj",
-   "ts": [
-    -163.2,
-    -1101.0
-   ],
-   "heading_true": 197
-  },
-  {
-   "path": "opensceneryx/objects/vegetation/ficus/2/13m.obj",
-   "ts": [
-    -213.6,
-    -1046.0
-   ],
-   "heading_true": 136
-  },
-  {
-   "path": "opensceneryx/objects/vegetation/ficus/1/15m.obj",
-   "ts": [
-    -214.5,
-    -1055.5
-   ],
-   "heading_true": 13
-  },
-  {
-   "path": "opensceneryx/objects/vegetation/ficus/2/14m.obj",
-   "ts": [
-    -214.0,
-    -1066.0
-   ],
-   "heading_true": 47
-  },
-  {
-   "path": "opensceneryx/objects/vegetation/ficus/2/10m.obj",
-   "ts": [
-    -206.6,
-    -1073.4
-   ],
-   "heading_true": 81
-  },
-  {
-   "path": "opensceneryx/objects/vegetation/ficus/2/11m.obj",
-   "ts": [
-    -160.6,
-    -989.0
-   ],
-   "heading_true": 253
-  },
-  {
-   "path": "opensceneryx/objects/vegetation/ficus/2/12m.obj",
-   "ts": [
-    -163.9,
-    -981.4
-   ],
-   "heading_true": 1
-  },
-  {
-   "path": "opensceneryx/objects/vegetation/ficus/3/7m.obj",
-   "ts": [
-    -157.0,
-    -978.6
-   ],
-   "heading_true": 251
-  },
-  {
-   "path": "opensceneryx/objects/vegetation/ficus/3/6m.obj",
-   "ts": [
-    -153.2,
-    -987.6
-   ],
-   "heading_true": 35
-  },
-  {
-   "path": "opensceneryx/objects/vegetation/musa/1/5.5m.obj",
+   "path": "opensceneryx/objects/vegetation/musa/1/5m.obj",
    "ts": [
     -150.4,
     -984.2
    ],
-   "heading_true": 306
+   "heading_true": 286
   },
   {
-   "path": "opensceneryx/objects/vegetation/musa/1/5.5m.obj",
+   "path": "opensceneryx/objects/vegetation/musa/1/5m.obj",
    "ts": [
     -154.8,
     -990.0
    ],
-   "heading_true": 267
+   "heading_true": 102
   },
   {
-   "path": "opensceneryx/objects/vegetation/musa/1/4.5m.obj",
+   "path": "opensceneryx/objects/vegetation/musa/1/5m.obj",
    "ts": [
     -177.6,
     -994.6
    ],
-   "heading_true": 292
+   "heading_true": 74
   },
   {
    "path": "opensceneryx/objects/vegetation/musa/1/5.5m.obj",
@@ -23856,23 +24926,23 @@
     -179.0,
     -997.5
    ],
-   "heading_true": 163
+   "heading_true": 209
   },
   {
-   "path": "opensceneryx/objects/vegetation/musa/1/5.5m.obj",
+   "path": "opensceneryx/objects/vegetation/musa/1/5m.obj",
    "ts": [
     -198.8,
     -1093.0
    ],
-   "heading_true": 318
+   "heading_true": 186
   },
   {
-   "path": "opensceneryx/objects/vegetation/musa/1/4.5m.obj",
+   "path": "opensceneryx/objects/vegetation/musa/1/5m.obj",
    "ts": [
     -200.6,
     -1091.0
    ],
-   "heading_true": 92
+   "heading_true": 256
   },
   {
    "path": "MisterX_Library/Vehicles/Cars/Golf_Silver.obj",
@@ -23880,7 +24950,7 @@
     -192.9,
     -1047.6
    ],
-   "heading_true": 251.2
+   "heading_true": 249.8
   },
   {
    "path": "MisterX_Library/Vehicles/Cars/Toyota_Camry_Silver.obj",
@@ -23888,7 +24958,7 @@
     -192.7,
     -1062.8
    ],
-   "heading_true": 71.0
+   "heading_true": 72.8
   },
   {
    "path": "MisterX_Library/Vehicles/Cars/Honda_CR_V_Silver.obj",
@@ -23896,7 +24966,7 @@
     -183.6,
     -1059.0
    ],
-   "heading_true": 252.0
+   "heading_true": 249.8
   },
   {
    "path": "MisterX_Library/Vehicles/Cars/Dodge_Ram_White.obj",
@@ -23904,7 +24974,7 @@
     -183.7,
     -1061.5
    ],
-   "heading_true": 249.5
+   "heading_true": 248.0
   },
   {
    "path": "MisterX_Library/Vehicles/Cars/VW_Jetta_Silver.obj",
@@ -23912,7 +24982,7 @@
     -183.5,
     -1064.0
    ],
-   "heading_true": 71.7
+   "heading_true": 68.3
   },
   {
    "path": "MisterX_Library/Vehicles/Cars/Toyota_Camry_Black.obj",
@@ -23920,7 +24990,7 @@
     -201.9,
     -1048.0
    ],
-   "heading_true": 72.5
+   "heading_true": 71.4
   },
   {
    "path": "MisterX_Library/Vehicles/Cars/Honda_CR_V_Red.obj",
@@ -23928,7 +24998,7 @@
     -201.8,
     -1055.7
    ],
-   "heading_true": 69.1
+   "heading_true": 72.8
   },
   {
    "path": "MisterX_Library/Vehicles/Cars/BMW_3_Silver.obj",
@@ -23936,7 +25006,7 @@
     -201.9,
     -1061.0
    ],
-   "heading_true": 248.7
+   "heading_true": 250.3
   },
   {
    "path": "MisterX_Library/Vehicles/Cars/Toyota_Camry_Blue.obj",
@@ -23944,7 +25014,7 @@
     -207.4,
     -1049.3
    ],
-   "heading_true": 162.5
+   "heading_true": 160.3
   },
   {
    "path": "MisterX_Library/Vehicles/Cars/Honda_CR_V_Black.obj",
@@ -23952,7 +25022,7 @@
     -207.3,
     -1058.6
    ],
-   "heading_true": 338.7
+   "heading_true": 340.6
   },
   {
    "path": "MisterX_Library/Vehicles/Cars/Golf_Silver.obj",
@@ -23960,7 +25030,7 @@
     -207.4,
     -1064.0
    ],
-   "heading_true": 160.0
+   "heading_true": 161.6
   },
   {
    "path": "MisterX_Library/Vehicles/Cars/Toyota_Camry_Silver.obj",
@@ -23968,7 +25038,7 @@
     -176.6,
     -1052.8
    ],
-   "heading_true": 158.6
+   "heading_true": 159.0
   },
   {
    "path": "MisterX_Library/Vehicles/Cars/Honda_CR_V_Silver.obj",
@@ -23976,7 +25046,7 @@
     -176.6,
     -1058.4
    ],
-   "heading_true": 158.0
+   "heading_true": 160.9
   },
   {
    "path": "MisterX_Library/Vehicles/Cars/Dodge_Ram_White.obj",
@@ -23984,7 +25054,7 @@
     -176.6,
     -1064.0
    ],
-   "heading_true": 160.4
+   "heading_true": 160.6
   },
   {
    "path": "MisterX_Library/Vehicles/Cars/VW_Jetta_Silver.obj",
@@ -23992,7 +25062,7 @@
     -176.6,
     -1069.6
    ],
-   "heading_true": 161.1
+   "heading_true": 161.0
   },
   {
    "path": "3D_people_library/ground_crew_male_7_marshaling.obj",
@@ -24147,6 +25217,302 @@
     -1070.2
    ],
    "heading_true": 250.3
+  },
+  {
+   "path": "opensceneryx/objects/vehicles/construction/diggers/1.obj",
+   "ts": [
+    -80.5,
+    -954.02
+   ],
+   "heading_true": 340.4
+  },
+  {
+   "path": "opensceneryx/objects/vehicles/construction/graders/1.obj",
+   "ts": [
+    -80.03,
+    -933.83
+   ],
+   "heading_true": 162.3
+  },
+  {
+   "path": "opensceneryx/objects/vehicles/construction/rollers/1.obj",
+   "ts": [
+    -82.66,
+    -920.33
+   ],
+   "heading_true": 159.3
+  },
+  {
+   "path": "opensceneryx/objects/vehicles/construction/dump_trucks/1.obj",
+   "ts": [
+    -93.9,
+    -961.6
+   ],
+   "heading_true": 70.3
+  },
+  {
+   "path": "opensceneryx/objects/vehicles/construction/dump_trucks/1.obj",
+   "ts": [
+    -90.6,
+    -918.5
+   ],
+   "heading_true": 250.3
+  },
+  {
+   "path": "opensceneryx/objects/vehicles/construction/dump_trucks/1.obj",
+   "ts": [
+    -90.6,
+    -908.88
+   ],
+   "heading_true": 253.3
+  },
+  {
+   "path": "opensceneryx/objects/vehicles/construction/dump_trucks/1.obj",
+   "ts": [
+    -79.28,
+    -910.7
+   ],
+   "heading_true": 338.4
+  },
+  {
+   "path": "opensceneryx/objects/vehicles/construction/brooms/1.obj",
+   "ts": [
+    -132.34,
+    -938.2
+   ],
+   "heading_true": 250.3
+  },
+  {
+   "path": "opensceneryx/objects/vehicles/construction/forklifts/1.obj",
+   "ts": [
+    -118.91,
+    -961.9
+   ],
+   "heading_true": 70.3
+  },
+  {
+   "path": "MisterX_Library/Vehicles/Construction/Bulldozer.obj",
+   "ts": [
+    -72.6,
+    -875.8
+   ],
+   "heading_true": 70.3
+  },
+  {
+   "path": "MisterX_Library/Airport/Vehicles/Trucks/Pickup_White.obj",
+   "ts": [
+    -68.9,
+    -900.8
+   ],
+   "heading_true": 250.3
+  },
+  {
+   "path": "opensceneryx/objects/furniture/pallets/11.obj",
+   "ts": [
+    -122.3,
+    -961.6
+   ],
+   "heading_true": 250.3
+  },
+  {
+   "path": "opensceneryx/objects/furniture/pallets/12.obj",
+   "ts": [
+    -111.2,
+    -965.0
+   ],
+   "heading_true": 264.4
+  },
+  {
+   "path": "opensceneryx/objects/furniture/pallets/13.obj",
+   "ts": [
+    -133.2,
+    -954.3
+   ],
+   "heading_true": 346.4
+  },
+  {
+   "path": "opensceneryx/objects/furniture/pallets/13.obj",
+   "ts": [
+    -133.2,
+    -966.3
+   ],
+   "heading_true": 336.4
+  },
+  {
+   "path": "opensceneryx/objects/furniture/pallets/13.obj",
+   "ts": [
+    -134.9,
+    -966.2
+   ],
+   "heading_true": 343.4
+  },
+  {
+   "path": "opensceneryx/objects/furniture/drums/2.obj",
+   "ts": [
+    -124.5,
+    -944.6
+   ],
+   "heading_true": 0
+  },
+  {
+   "path": "opensceneryx/objects/furniture/drums/2.obj",
+   "ts": [
+    -125.2,
+    -944.4
+   ],
+   "heading_true": 70
+  },
+  {
+   "path": "opensceneryx/objects/furniture/drums/2.obj",
+   "ts": [
+    -124.8,
+    -945.3
+   ],
+   "heading_true": 140
+  },
+  {
+   "path": "opensceneryx/objects/furniture/pallets/10.obj",
+   "ts": [
+    -90.2,
+    -891.3
+   ],
+   "heading_true": 351.4
+  },
+  {
+   "path": "opensceneryx/objects/furniture/cones_bollards/3.obj",
+   "ts": [
+    -88.1,
+    -900.7
+   ],
+   "heading_true": 40
+  },
+  {
+   "path": "3D_people_library/worker_theodolite.obj",
+   "ts": [
+    -77.2,
+    -927.4
+   ],
+   "heading_true": 340.4
+  },
+  {
+   "path": "3D_people_library/worker_lead_level.obj",
+   "ts": [
+    -84.6,
+    -931.4
+   ],
+   "heading_true": 70.3
+  },
+  {
+   "path": "3D_people_library/worker_with_wheelbarrow.obj",
+   "ts": [
+    -84.0,
+    -945.6
+   ],
+   "heading_true": 160.3
+  },
+  {
+   "path": "3D_people_library/worker_pick_axe.obj",
+   "ts": [
+    -84.3,
+    -953.4
+   ],
+   "heading_true": 250.3
+  },
+  {
+   "path": "3D_people_library/worker_waving.obj",
+   "ts": [
+    -88.0,
+    -957.6
+   ],
+   "heading_true": 43.8
+  },
+  {
+   "path": "3D_people_library/worker_stop_sign.obj",
+   "ts": [
+    -71.2,
+    -887.0
+   ],
+   "heading_true": 160.3
+  },
+  {
+   "path": "3D_people_library/worker_walking.obj",
+   "ts": [
+    -88.0,
+    -927.5
+   ],
+   "heading_true": 160.3
+  },
+  {
+   "path": "3D_people_library/worker_walking_2.obj",
+   "ts": [
+    -75.6,
+    -911.6
+   ],
+   "heading_true": 318.6
+  },
+  {
+   "path": "3D_people_library/worker.obj",
+   "ts": [
+    -73.3,
+    -917.2
+   ],
+   "heading_true": 70.3
+  },
+  {
+   "path": "MisterX_Library/People/Worker_1.obj",
+   "ts": [
+    -72.4,
+    -918.4
+   ],
+   "heading_true": 96.9
+  },
+  {
+   "path": "MisterX_Library/People/Worker_2.obj",
+   "ts": [
+    -70.6,
+    -907.2
+   ],
+   "heading_true": 191.3
+  },
+  {
+   "path": "MisterX_Library/People/Airport_Worker_4.obj",
+   "ts": [
+    -69.6,
+    -905.8
+   ],
+   "heading_true": 11.3
+  },
+  {
+   "path": "MisterX_Library/People/Worker_1.obj",
+   "ts": [
+    -71.1,
+    -905.7
+   ],
+   "heading_true": 272.1
+  },
+  {
+   "path": "MisterX_Library/People/Airport_Worker_1_Broom_anim.obj",
+   "ts": [
+    -107.4,
+    -923.0
+   ],
+   "heading_true": 250.3
+  },
+  {
+   "path": "MisterX_Library/People/Worker_2.obj",
+   "ts": [
+    -119.4,
+    -959.2
+   ],
+   "heading_true": 25.4
+  },
+  {
+   "path": "3D_people_library/worker.obj",
+   "ts": [
+    -76.9,
+    -942.8
+   ],
+   "heading_true": 70.3
   }
  ],
  "lights": [
@@ -24157,7 +25523,7 @@
     -146.05,
     -982.3
    ],
-   "z": 12.8,
+   "z": 12.9,
    "aim_ts": [
     -108.30000000000001,
     -976.3
@@ -24168,27 +25534,22 @@
     0.86
    ],
    "range_m": 170,
-   "mast": "mast_platform",
+   "mast": "mast_apron",
    "lamps": [
     [
-     -0.85,
-     0.3,
-     12.82
+     -0.66,
+     0.22,
+     12.95
     ],
     [
-     -0.3,
-     0.3,
-     12.82
+     0,
+     0.22,
+     12.95
     ],
     [
-     0.3,
-     0.3,
-     12.82
-    ],
-    [
-     0.85,
-     0.3,
-     12.82
+     0.66,
+     0.22,
+     12.95
     ]
    ]
   },
@@ -24199,7 +25560,7 @@
     -147.45,
     -1055.3
    ],
-   "z": 12.8,
+   "z": 12.9,
    "aim_ts": [
     -109.69999999999999,
     -1059.3
@@ -24210,27 +25571,22 @@
     0.86
    ],
    "range_m": 170,
-   "mast": "mast_platform",
+   "mast": "mast_apron",
    "lamps": [
     [
-     -0.85,
-     0.3,
-     12.82
+     -0.66,
+     0.22,
+     12.95
     ],
     [
-     -0.3,
-     0.3,
-     12.82
+     0,
+     0.22,
+     12.95
     ],
     [
-     0.3,
-     0.3,
-     12.82
-    ],
-    [
-     0.85,
-     0.3,
-     12.82
+     0.66,
+     0.22,
+     12.95
     ]
    ]
   },
@@ -24258,6 +25614,33 @@
      0,
      1.62,
      8.15
+    ]
+   ]
+  },
+  {
+   "name": "farol norte",
+   "kind": "street",
+   "ts": [
+    -142.4,
+    -1094.6
+   ],
+   "z": 8.4,
+   "aim_ts": [
+    -142.0,
+    -1088.0
+   ],
+   "color": [
+    1.0,
+    0.97,
+    0.9
+   ],
+   "range_m": 40,
+   "mast": "pole_lamp",
+   "lamps": [
+    [
+     0,
+     0.8,
+     8.28
     ]
    ]
   },
@@ -25261,6 +26644,7 @@
  "ground": {
   "seed": 17,
   "wear": 0.8,
+  "concrete": "library",
   "colors": {
    "dirt": [
     194,
@@ -25496,15 +26880,15 @@
    "name": "Plataforma - piso de la cubierta - anden",
    "from_tsz": [
     -137.0,
-    -1014.0,
+    -1014.4,
     0
    ],
    "to_tsz": [
     -153.6,
-    -1012.0,
+    -1014.4,
     0
    ],
-   "width": 1.6
+   "width": 1.2
   },
   {
    "name": "Anden de la plataforma, de punta a punta",
@@ -25580,5 +26964,9 @@
    "radius": 4,
    "why": "P1: gate of the access road, both leaves"
   }
- ]
+ ],
+ "bake_sizes": {
+  "OBJ_heap_base": 1024,
+  "OBJ_earth_ridge_*": 1024
+ }
 }

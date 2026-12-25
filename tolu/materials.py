@@ -47,3 +47,25 @@ MATERIALS.update({
     "wine_bag": dict(base="fabric", color=(104, 38, 50)),
     "shed_roof": dict(base="roof_zinc", color=(92, 78, 66), rough=.85, metal=0, vary=.2),
 })
+MATERIALS.update({                                                             # videos of February 2024 and August 2026
+    "navy_frame": dict(base="paint", color=(40, 42, 84), rough=.5, vary=.05),
+    "navy_deck": dict(base="paint", color=(58, 62, 96), rough=.7, vary=.10),
+    "wheel_blue": dict(base="paint", color=(46, 122, 176), rough=.6),
+    "teal_bag": dict(base="fabric", color=(34, 84, 112)),
+    "tarp_blue": dict(base="fabric", color=(62, 72, 122), rough=.75, vary=.10, vary_size=1.2),
+    "orange_cone": dict(base="orange", color=(226, 78, 40), rough=.6, vary=.04),
+    "cardboard": dict(base="wood", color=(196, 140, 84), rough=.9, vary=.05),
+    "cardboard_tape": dict(base="wood", color=(214, 176, 128), rough=.6),
+    "wall_blue": dict(base="paint", color=(46, 88, 160), rough=.65, vary=.07, streaks=.2, splash=.2),
+})
+MATERIALS.update({                                                             # works on the new apron: official video of 2026 (V3) and aerial of August 2026 (V1)
+    "base_heap": dict(base="soil", color=(164, 144, 118), relief=1.0, vary=.26, vary_size=.5),
+    "base_stone": dict(base="soil", color=(172, 156, 132), vary=.10),
+    "ridge_soil": dict(base="soil", color=(136, 120, 93), relief=1.0, vary=.30, vary_size=.3),
+    "ridge_clod": dict(base="soil", color=(132, 114, 88), vary=.15),
+    "heap_far": dict(base="soil", color=(224, 197, 161), keep=True),           # hull of the far levels: lighter, because the bake darkens what lies under another face
+    "ridge_far": dict(base="soil", color=(188, 166, 129), keep=True),
+    "tent_cloth": dict(base="fabric", color=(204, 211, 232), rough=.8, vary=.04),
+    "tent_leg": dict(base="paint", color=(206, 206, 204), rough=.5),
+    "tent_weight": dict(base="fabric", color=(62, 64, 70), rough=.9, vary=.08),
+})

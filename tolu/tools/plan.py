@@ -25,7 +25,7 @@ def band(line, width):
     return r(geom.offset(line, width / 2) + geom.offset(line, -width / 2)[::-1])
 
 
-def ragged(a, b, amp=.5, step=9.0):
+def ragged(a, b, amp=.5, step=9.0, rnd=rnd):
     """Edge of graded earth: almost straight, never ruled."""
     n = max(2, int(math.dist(a, b) // step))
     u = ((b[0] - a[0]) / math.dist(a, b), (b[1] - a[1]) / math.dist(a, b))
@@ -36,9 +36,9 @@ def ragged(a, b, amp=.5, step=9.0):
     return out
 
 
-d.update(version="1.0.0", sims=["xp11", "xp12"], package="", short_name="Tolu_Golfo_de_Morrosquillo")
+d.update(version="1.1.0", sims=["xp11", "xp12"], package="", short_name="Tolu_Golfo_de_Morrosquillo")
 d["todo"] = []
-d["ground"] = {"seed": 17, "wear": .8, "colors": {"dirt": [194, 160, 114]}}
+d["ground"] = {"seed": 17, "wear": .8, "concrete": "library", "colors": {"dirt": [194, 160, 114]}}
 d["xplane"] = {"ground": "ales", "grass": "3d", "always_flatten": True, "windsocks": [[-45.8, -1086.9]]}
 
 # ---------------------------------------------------------------------------------------------------------------- runway
@@ -82,12 +82,23 @@ add("Calle de rodaje A", "taxiway", "asphalt",
      (-26.6, -1006.8), (-23.3, -1002.1), (-22.3, -999), (-22.3, -1036.9), (-24.3, -1036.8), (-29.5, -1033.9), (-72.8, -1033.2), (-76.0, -1037.9),
      (-78.0, -1044.5), (-79.0, -1045)])
 add("Calle de rodaje B", "taxiway", "asphalt",
-    [(-79.0, -883), (-22.3, -884), (-22.3, -930), (-24.5, -925.5), (-29.0, -922.8), (-69.5, -922.0), (-73.0, -924.5), (-74.6, -930), (-75.4, -977.5), (-79.0, -977.5)])
-add("Plataforma nueva", "apron", "concrete", [(-160.5, -882.5), (-78.0, -882.5), (-78.0, -970.5), (-160.5, -970.5)], slab=[5.0, 5.0],
-    tint=[238, 236, 230, .42], axis_true=160.35)
+    [(-73.4, -883.2), (-22.3, -884), (-22.3, -930), (-24.5, -925.5), (-29.0, -922.8), (-70.0, -922.0), (-72.6, -920.6), (-73.4, -917.8)])
+# August 2026 (V1, homography of ten corners, 0.6 to 2.3 m of error here): everything is poured except a strip along the west edge, where the base is still in sight
+# "shoulder" and not "apron" while the works last: no aircraft uses it, so no oil and no tyre dirt on a slab that the aerial shows clean and white
+add("Plataforma nueva", "shoulder", "concrete", [(-160.5, -882.5), (-75.0, -882.5), (-75.0, -898.6), (-78.4, -899.0), (-81.0, -900.0), (-83.2, -901.7), (-84.8, -904.2), (-85.5, -907.5),
+     (-85.5, -965.5), (-78.0, -965.5), (-78.0, -970.5), (-160.5, -970.5)], slab=[5.0, 5.0], tint=[238, 236, 230, .42], level=4, axis_true=160.35)
+own_rnd = random.Random(31)                                                                         # its own numbers: the edges drawn before stay where they were
+strip = ragged((-76.9, -966.6), (-75.8, -950), .35, 4, own_rnd) + ragged((-75.8, -950), (-75.2, -934), .35, 4, own_rnd) + ragged((-75.2, -934), (-74.2, -923.6), .3, 4, own_rnd)
+add("Base sin fundir", "shoulder", "gravel", strip + [(-74.2, -923.6), (-71.9, -921.2), (-71.9, -883.4), (-87.6, -883.4), (-87.6, -966.6)], tint=[166, 162, 160, .5], fade=1.4, level=2, axis_true=160.35)
+lane = ragged((-82.7, -964.6), (-82.4, -912), .22, 3, own_rnd) + [(-82.4, -912), (-81.8, -907.6), (-80.4, -904.6), (-77.9, -902.4), (-77.6, -898.0)]
+add("Base humeda", "shoulder", "gravel", lane + [(-87.0, -898.0), (-87.0, -964.6)], tint=[116, 113, 112, .6], level=3, axis_true=160.35)
+add("Tierra sobrante sur", "shoulder", "dirt", [(-164.0, -884.0), (-67.0, -884.0), (-67.0, -872.6)] + ragged((-68.0, -872.6), (-105.0, -868.6), .7, 4, own_rnd) +       # runs under the slab and the graded strip
+   
+    ragged((-105.0, -868.6), (-110.0, -873.6), .3, 3, own_rnd) + ragged((-110.0, -873.6), (-141.0, -873.8), .4, 4, own_rnd) + ragged((-141.0, -873.8), (-146.0, -869.6), .3, 3, own_rnd) +
+    ragged((-146.0, -869.6), (-164.6, -870.2), .6, 4, own_rnd) + [(-164.6, -870.2)], tint=[136, 123, 98, .75], fade=1.8, level=1, axis_true=160.35)
 add("Union de plataformas", "shoulder", "concrete", [(-137.5, -970.4), (-78.0, -970.4), (-77.8, -977.1), (-136.9, -976.6)], slab=[5.0, 5.0], axis_true=160.35)
 add("Plataforma", "apron", "concrete", [(-136.8, -976.5), (-77.7, -977), (-79.2, -1069.5), (-138.7, -1069)], slab=[4.6, 4.6], tint=[196, 180, 150, .34],
-    axis_true=160.35, edge_line=True)
+    axis_true=160.35)
 # paths between terminal and apron
 add("Anden sur", "walkway", "concrete", [(-155.4, -1002.6), (-137.2, -1004.2), (-137.4, -1008.2), (-155.4, -1009.0)], slab=[2.0, 2.0])
 add("Sendero 1", "walkway", "concrete", [(-155.0, -1020.9), (-137.5, -1020.9), (-137.5, -1023.2), (-155.0, -1023.2)], slab=[2.3, 2.3])
@@ -187,7 +198,7 @@ d["links"] = [
     walk("Sendero 2 - anden de la terminal", (-138.4, -1041.4, 0), (-153.4, -1041.4, .1)),
     walk("Sendero 3 - anden de la terminal", (-138.8, -1050.0, 0), (-153.4, -1050.0, .1), 2.0),
     walk("Sendero 4 - anden de la terminal", (-139.0, -1062.9, 0), (-153.4, -1062.9, .1)),
-    walk("Plataforma - piso de la cubierta - anden", (-137.0, -1014.0, 0), (-153.6, -1012.0, 0), 1.6),
+    walk("Plataforma - piso de la cubierta - anden", (-137.0, -1014.4, 0), (-153.6, -1014.4, 0), 1.2),
     walk("Anden de la plataforma, de punta a punta", (-153.6, -1024.0, .1), (-153.6, -1066.0, .1), 1.0),
     walk("Parqueadero - via de servicio - plataforma", (-178.6, -1012.0, 0), (-176.0, -1004.9, 0), 2.4),
     walk("Via de servicio, detras de la terminal", (-170.0, -1004.4, 0), (-154.0, -1004.6, 0), 2.4),

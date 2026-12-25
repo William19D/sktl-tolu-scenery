@@ -338,15 +338,24 @@ def build(ap, b):
     roof.pipe([(-171.0, -1049.2, 7.4), (-171.0, -1049.2, 8.7)], .012, "metal_dark")
 
     # ================================================================ annex on the apron side: blue frame with a light sheet
-    for t in (-155.6, -149.3, -143.0):
-        for s in (-1007.5, -1015.8):                                                         # satellite: roof from s -1007 to -1016.3, clear of the service way
-            roof.box(t - .11, t + .11, s - .11, s + .11, pc.FOUNDATION, 3.38, "royal")
-    for s in (-1007.5, -1015.8):
-        roof.box(-156.0, -142.6, s - .07, s + .07, 3.16, 3.38, "royal")
-    for i in range(8):
-        t = -155.9 + 13.2 * i / 7
-        roof.box(t - .05, t + .05, -1016.2, -1007.1, 3.36, 3.48, "royal")
-    pc.roof_sheet(W(0.0, roof), -1016.3, -1007.0, [(-156.1, 3.58), (-142.5, 3.50)], .05, "roof_blue_light", "roof_blue_light", "royal", ribs=False)
+    # measured on the frame of 13:24 (February 2024): eave 4.87 at the apron, 8 % of slope up to the terminal, posts of .34 every 3.94 m; the fire truck of 3.7 m stands under it
+    top = lambda t: 4.87 + .08 * (-142.44 - t)
+    rows = (-1007.35, -1015.8)
+    for t in (-154.7, -150.77, -146.83, -142.89):
+        for s in rows:
+            roof.box(t - .17, t + .17, s - .17, s + .17, pc.FOUNDATION, top(t) - .30, "royal")
+    for s in rows:
+        q = [(t, top(t) - d) for t, d in ((-156.05, .32), (-142.52, .32), (-142.52, .13), (-156.05, .13))]
+        for e, sg in ((-.07, -1), (.07, 1)):
+            f_ = [(t, s + e, z) for t, z in q]
+            roof.face(f_ if sg < 0 else f_[::-1], "royal")
+        roof.face([(q[0][0], s + .07, q[0][1]), (q[1][0], s + .07, q[1][1]), (q[1][0], s - .07, q[1][1]), (q[0][0], s - .07, q[0][1])], "royal")
+        for t, z0, z1 in ((-156.05, q[0][1], q[3][1]), (-142.52, q[1][1], q[2][1])):
+            roof.box(t - .02, t + .02, s - .07, s + .07, z0, z1, "royal")
+    for i in range(9):
+        t = -155.95 + 13.36 * i / 8
+        roof.box(t - .045, t + .045, -1016.2, -1007.1, top(t) - .16, top(t) - .05, "royal")
+    pc.roof_sheet(W(0.0, roof), -1016.3, -1007.0, [(-156.1, top(-156.1)), (-142.44, top(-142.44))], .05, "roof_blue_light", "roof_blue_light", "royal", ribs=False)
 
     interior(ap, inside, E, W, N, S)
     outside(walk, W)

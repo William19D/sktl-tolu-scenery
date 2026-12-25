@@ -17,7 +17,7 @@ rnd = random.Random(21)
 H = lambda dt, ds: round(ap.frame.true_heading(dt, ds), 2)
 NORTH, SOUTH, WEST, EAST = H(0, -1), H(0, 1), H(1, 0), H(-1, 0)            # directions of the plan, not of the compass
 paved = [(p["name"], p["outline"]) for p in ap.pavements]
-objects, library = [], []
+objects, library, raw = [], [], []
 
 
 def put(model, t, s, heading, **k):
@@ -26,6 +26,12 @@ def put(model, t, s, heading, **k):
 
 def lib(path, t, s, heading, **k):
     library.append(dict(path=path, ts=[round(t, 2), round(s, 2)], heading_true=round(heading % 360, 1), **k))
+
+
+def own(name, t, s, heading, glass=False):
+    """Finished models of objects/xplane: trees and hedges of tools/trees.py, fire truck of tools/vehicles.py."""
+    for e in ("", "_vidrio") if glass else ("",):
+        raw.append(dict(file=f"objects/xplane/SKTL_{name}{e}.obj", ts=[round(t, 3), round(s, 3)], heading_true=round(heading % 360, 2), sims=["xp11", "xp12"]))
 
 
 def along(model, a, b, step, side=0.0, brace=None):
@@ -59,22 +65,20 @@ put("met_mast", 38.3, -994.0, EAST)
 put("flag_small", -152.2, -1039.0, WEST)
 
 # -------------------------------------------------------------------------------------------------------------------- hedges
-def hedge(model, a, b, gaps=()):
-    for p, u, _ in along(model, a, b, 2.0):
-        c = (p[0] + u[0], p[1] + u[1])
-        if not any(lo < (c[0] if abs(u[0]) > .7 else c[1]) < hi for lo, hi in gaps):
-            put(model, *p, H(*u))
+def hedge(model, a, b):
+    for i, (p, u, _) in enumerate(along(model, a, b, 2.0)):
+        own(model + "_" + "AB"[i % 2] if model == "Seto_Ixora" else model, *p, H(*u))
 
 
 for s in (-1020.15, -1023.95, -1039.65, -1043.15, -1046.85, -1053.95, -1061.05, -1064.75):                 # both sides of the four paths
-    hedge("hedge_ixora", (-150.6, s), (-139.9, s))
-hedge("hedge_ixora", (-142.0, -1009.2), (-138.0, -1009.2))                                                  # between the strip to the kiosk and the covered floor
+    hedge("Seto_Ixora", (-150.6, s), (-139.9, s))
+hedge("Seto_Ixora", (-142.0, -1009.2), (-138.0, -1009.2))                                                  # between the strip to the kiosk and the covered floor
 for a, b in ((-1024.7, -1038.9), (-1054.7, -1060.3)):                                   # edge of the apron between the paths
-    hedge("hedge_ixora", (-139.55, a), (-139.55, b))
-hedge("hedge_yellow", (-169.9, -1074.5), (-161.6, -1078.4))
-hedge("hedge_yellow", (-161.6, -1078.4), (-153.6, -1081.9))
-hedge("hedge_yellow", (-168.6, -1069.6), (-153.0, -1069.6))
-hedge("hedge_yellow", (-201.8, -1070.0), (-190.6, -1073.2))
+    hedge("Seto_Ixora", (-139.55, a), (-139.55, b))
+hedge("Seto_Amarillo", (-169.9, -1074.5), (-161.6, -1078.4))
+hedge("Seto_Amarillo", (-161.6, -1078.4), (-153.6, -1081.9))
+hedge("Seto_Amarillo", (-168.6, -1069.6), (-153.0, -1069.6))
+hedge("Seto_Amarillo", (-201.8, -1070.0), (-190.6, -1073.2))
 for t, s in ((-164.6, -1073.6), (-161.0, -1075.3), (-157.4, -1077.6), (-172.2, -1073.0)):
     put("bush_silver", t, s, rnd.randrange(360))
 for t, s in ((-173.6, -1071.6), (-172.6, -1071.5), (-173.3, -1072.6), (-171.6, -1072.0)):
@@ -95,11 +99,22 @@ for i in range(8):
 for i in range(13):
     put("barrier", -136.2 + 4.35 * i, -972.9 + rnd.uniform(-.10, .10), WEST + rnd.uniform(-1.5, 1.5))
 put("baggage_bars", -142.6, -1052.2, H(1, .04))
-put("baggage_bars", -147.2, -1052.4, H(1, .02))
 put("trolley_flat", -142.8, -1062.9, H(1, .05))
-put("trolley_flat", -146.4, -1063.1, H(1, -.03))
-for t, s in ((-136.8, -1055.6), (-138.3, -1046.3), (-138.2, -1040.4), (-138.2, -1025.2)):
+for t, s in ((-136.8, -1055.6), (-138.2, -1040.4), (-138.2, -1025.2), (-137.4, -1024.1)):
     put("cone", t, s, rnd.randrange(360))
+# details of the video of February 2024 (V4, 12:54 to 13:27), measured with its solved cameras
+own("Bomberos", -150.35, -1011.65, WEST, True)                                                              # under the blue canopy, looking at the apron
+put("radio_mast", -147.5, -1083.0, WEST)
+put("gpu_tarp", -134.8, -1064.8, H(.04, 1))
+put("cone_stack", -138.95, -1046.35, WEST)
+put("trolley_long", -146.6, -1063.1, H(1, -.03))                                                            # in the video these two stand beside the aircraft; here with the other carts
+put("cage_cart", -147.4, -1052.3, H(1, .02))
+put("extinguisher_wheeled", -155.68, -1039.95, WEST)
+put("stool_white", -155.35, -1039.3, WEST + 8)
+put("desk_blue", -155.68, -1043.6, WEST)
+for t in (-152.5, -155.2, -156.3, -159.3):
+    put("post_tall", t, -1100.0, WEST)
+put("bollard_hazard", -107.6, -1072.0, WEST)
 
 # -------------------------------------------------------------------------------------------------- houses west of the runway
 def house(model, t, s, xt, xs):
@@ -120,13 +135,13 @@ V = "opensceneryx/objects/vegetation/"
 with open(os.path.join(os.path.dirname(PATH), "research", "trees.json"), encoding="utf-8") as f:
     for t, s, kind, h in json.load(f):
         lib(f"{V}ficus/{kind}.obj", t, s, h)
-near = [(-147.2, -1031.4, "2/10m"), (-148.3, -1026.6, "3/7m"), (-146.6, -1035.8, "3/7m"), (-146.0, -1066.9, "2/10m"), (-148.6, -1073.6, "2/10m"),
-        (-182.6, -1013.2, "2/12m"), (-184.0, -1009.4, "3/7m"), (-185.9, -1036.2, "2/10m"), (-196.8, -1025.6, "2/12m"), (-199.0, -1033.0, "2/13m"), (-198.6, -1012.0, "2/13m"),
-        (-205.0, -1021.0, "1/15m"), (-207.0, -1034.0, "2/14m"), (-190.0, -1008.5, "2/12m"), (-188.0, -1086.2, "2/11m"), (-163.2, -1101.0, "2/10m"), (-213.6, -1046.0, "2/13m"),
-        (-214.5, -1055.5, "1/15m"), (-214.0, -1066.0, "2/14m"), (-206.6, -1073.4, "2/10m"), (-160.6, -989.0, "2/11m"), (-163.9, -981.4, "2/12m"), (-157.0, -978.6, "3/7m"),
-        (-153.2, -987.6, "3/6m")]
-for t, s, kind in near:
-    lib(f"{V}ficus/{kind}.obj", t, s, rnd.randrange(360))
+# own trees inside the airport: feet where the satellite and the solved cameras put them (tools/trees.py)
+for name, t, s, h in (("Mango_Norte", -147.8, -1068.0, SOUTH), ("Mango_Sur", -146.9, -1033.4, SOUTH), ("Arbolito", -151.1, -1057.7, 20), ("Arbusto", -146.7, -1018.5, 75),
+                      ("Mango_Joven", -181.6, -1011.6, 40), ("Laurel", -186.0, -1035.4, 130), ("Mango_Joven", -199.0, -1028.6, 200), ("Jardin_Alto", -203.4, -1034.4, 300),
+                      ("Laurel", -198.6, -1011.0, 15), ("Jardin_Ancho", -207.4, -1019.4, 65), ("Mango_Joven", -190.2, -1007.4, 285), ("Laurel", -187.0, -1086.2, 95), ("Laurel", -163.4, -1104.4, 220),
+                      ("Sombrilla_A", -214.6, -1046.0, 10), ("Sombrilla_B", -215.4, -1055.8, 150), ("Sombrilla_A", -215.0, -1066.2, 235), ("Mango_Joven", -207.6, -1074.2, 325),
+                      ("Jardin_Ancho", -161.4, -988.6, 180), ("Jardin_Alto", -165.6, -980.8, 80), ("Laurel", -157.0, -978.6, 250), ("Arbusto", -153.2, -987.6, 0)):
+    own(name, t, s, h)
 for t, s in ((-150.4, -984.2), (-154.8, -990.0), (-177.6, -994.6), (-179.0, -997.5), (-198.8, -1093.0), (-200.6, -1091.0)):
     lib(f"{V}musa/1/{rnd.choice(('4.5m', '5m', '5.5m'))}.obj", t, s, rnd.randrange(360))
 # cars where the satellite shows them
@@ -148,10 +163,68 @@ people = [(P3 + "ground_crew_male_7_marshaling", -122.9, -1059.5, d["stands"][0]
 for path, t, s, h, z in people:
     lib(path + ".obj", t, s, h, **({"agl": z} if z else {}))
 
+# ------------------------------------------------------------------------------------------------- works on the new apron
+# Kinds of machine and most places: official video of 2026 (V3, 0:07, camera solved: the trucks come out 2.5 m wide); state of the slab, tent, stacks and soil ridge: aerial of August 2026 (V1).
+# Sizes read in the public sources of OpenSceneryX: its vehicles have their origin at the front bumper, so here t, s is the middle of the machine.
+OSX, MXV = "opensceneryx/objects/", "MisterX_Library/"
+works = []
+
+
+def machine(path, t, s, heading, long, wide, front=True):
+    u = ap.direction(heading)
+    lib(path + ".obj", t + u[0] * long / 2 * front, s + u[1] * long / 2 * front, heading)
+    works.append((os.path.basename(os.path.dirname(path)) + "/" + os.path.basename(path), geom.rect((t, s), u, long, wide)))
+
+
+def crew(name, t, s, heading):
+    lib(name + ".obj", t, s, heading)
+    works.append((os.path.basename(name), geom.rect((t, s), (0, 1), .6, .6)))
+
+
+CON = OSX + "vehicles/construction/"
+put("heap_base", -80.7, -959.6, NORTH)                                                                       # its -y side, where the loader digs, looks south
+machine(CON + "diggers/1", -80.5, -951.9, NORTH, 4.25, 1.72)                                                # loader at the heap
+machine(CON + "graders/1", -80.2, -938.6, SOUTH + 2, 9.54, 3.44)                                            # shapes the strip
+machine(CON + "rollers/1", -82.6, -923.6, SOUTH - 1, 6.55, 2.28)                                            # and this one follows it
+machine(CON + "dump_trucks/1", -90.4, -961.6, EAST, 7.0, 2.4)                                               # has just tipped its load
+machine(CON + "dump_trucks/1", -94.1, -918.5, WEST, 7.0, 2.4)                                               # these two wait where the video shows them
+machine(CON + "dump_trucks/1", -94.1, -908.7, WEST + 3, 7.0, 2.4)
+machine(CON + "dump_trucks/1", -79.4, -907.2, NORTH - 2, 7.0, 2.4)
+machine(CON + "brooms/1", -134.3, -938.2, WEST, 3.92, 2.42)
+machine(CON + "forklifts/1", -116.7, -961.9, EAST, 4.41, 1.60)
+machine(MXV + "Vehicles/Construction/Bulldozer", -72.6, -875.8, EAST, 6.0, 3.2, False)                      # size not known: 6 x 3.2 m kept free
+machine(MXV + "Airport/Vehicles/Trucks/Pickup_White", -68.9, -900.8, WEST, 5.6, 2.1, False)
+put("site_tent", -72.9, -917.8, WEST, joins=["worker.obj", "Worker_1.obj"])
+works += [("heap", geom.rect((-80.7, -959.6), (1, 0), 8.0, 5.0))] + [("tent leg", geom.rect((-72.9 + a, -917.8 + b), (1, 0), .3, .3)) for a in (-1.6, 1.6) for b in (-1.6, 1.6)]
+for i, (n, t, s) in enumerate((("a", -158.4, -875.9), ("b", -150.3, -875.6), ("c", -141.9, -877.9), ("c", -133.5, -878.3), ("c", -125.1, -877.9), ("c", -116.7, -878.2), ("a", -108.6, -876.6), ("b", -100.4, -875.5),
+                               ("a", -92.2, -875.9), ("b", -84.0, -875.5))):                              # lengths of 9.7 m that overlap, every second one turned round
+    put("earth_ridge_" + n, t, s, H(1, .03 * (i % 3 - 1)) + 180 * (i % 2), joins=["earth_ridge_a", "earth_ridge_b", "earth_ridge_c"])
+for path, t, s, h, long, wide in (("furniture/pallets/11", -122.3, -961.6, WEST, 1.24, 2.5), ("furniture/pallets/12", -111.2, -965.0, WEST + 14, 2.3, 4.4), ("furniture/pallets/13", -133.2, -954.3, NORTH + 6, 1.3, 1.2),
+                                  ("furniture/pallets/13", -133.2, -966.3, NORTH - 4, 1.3, 1.2), ("furniture/pallets/13", -134.9, -966.2, NORTH + 3, 1.3, 1.2), ("furniture/drums/2", -124.5, -944.6, 0, .6, .6),
+                                  ("furniture/drums/2", -125.2, -944.4, 70, .6, .6), ("furniture/drums/2", -124.8, -945.3, 140, .6, .6), ("furniture/pallets/10", -90.2, -891.3, NORTH + 11, 1.2, 1.2),
+                                  ("furniture/cones_bollards/3", -88.1, -900.7, 40, 1.3, 2.6)):
+    machine(OSX + path, t, s, h, long, wide, False)
+for name, t, s, h in ((P3 + "worker_theodolite", -77.2, -927.4, NORTH), (P3 + "worker_lead_level", -84.6, -931.4, EAST), (P3 + "worker_with_wheelbarrow", -84.0, -945.6, SOUTH), (P3 + "worker_pick_axe", -84.3, -953.4, WEST),
+                      (P3 + "worker_waving", -88.0, -957.6, H(-1, -.5)), (P3 + "worker_stop_sign", -71.2, -887.0, SOUTH), (P3 + "worker_walking", -88.0, -927.5, SOUTH), (P3 + "worker_walking_2", -75.6, -911.6, H(.4, -1)),
+                      (P3 + "worker", -73.3, -917.2, EAST), (MX + "Worker_1", -72.4, -918.4, H(-1, .5)), (MX + "Worker_2", -70.6, -907.2, H(.6, 1)), (MX + "Airport_Worker_4", -69.6, -905.8, H(-.6, -1)),
+                      (MX + "Worker_1", -71.1, -905.7, H(1, -.4)), (MX + "Airport_Worker_1_Broom_anim", -107.4, -923.0, WEST), (MX + "Worker_2", -119.4, -959.2, H(-1, -1)), (P3 + "worker", -76.9, -942.8, EAST)):
+    crew(name, t, s, h)
+for s in (-928.4, -934.6, -940.8, -947.0, -953.2):                                                           # the fresh edge of the slab
+    put("cone", -86.0, s, (s * 37) % 360)
+for s in (-903.6, -908.6, -913.6):                                                                          # end of the closed taxiway
+    put("cone", -65.6, s, (s * 53) % 360)
+d["bake_sizes"] = {**d.get("bake_sizes", {}), "OBJ_heap_base": 1024, "OBJ_earth_ridge_*": 1024}                # soil: half the usual picture is enough, and the ZIP is 24 MB lighter
+for i, (n, a) in enumerate(works):
+    for m, b in works[i + 1:]:
+        q = geom.clip_convex(a, geom.ccw(b))
+        if len(q) > 2 and abs(geom.area2(q)) > .02:
+            print(f"FAIL  {n} and {m} share a place")
+
 # ----------------------------------------------------------------------------------------------------------------- lights
-d["lights"] = [dict(name=f"mastil {i + 1}", kind="flood", ts=[t + .25, s], z=12.8, aim_ts=[t + 38, s + (6 if i == 0 else -4)], color=[1.0, .95, .86], range_m=170, mast="mast_platform",
-                    lamps=[[x, .30, 12.82] for x in (-.85, -.30, .30, .85)]) for i, (t, s) in enumerate(MASTS)]
+d["lights"] = [dict(name=f"mastil {i + 1}", kind="flood", ts=[t + .25, s], z=12.9, aim_ts=[t + 38, s + (6 if i == 0 else -4)], color=[1.0, .95, .86], range_m=170, mast="mast_apron",
+                    lamps=[[x, .22, 12.95] for x in (-.66, 0, .66)]) for i, (t, s) in enumerate(MASTS)]
 d["lights"].append(dict(name="farol", kind="street", ts=[-181.4, -1084.1], z=8.2, aim_ts=[-186.0, -1080.0], color=[1.0, .86, .62], range_m=45, mast="mast_siren", lamps=[[0, 1.62, 8.15]]))
+d["lights"].append(dict(name="farol norte", kind="street", ts=[-142.4, -1094.6], z=8.4, aim_ts=[-142.0, -1088.0], color=[1.0, .97, .9], range_m=40, mast="pole_lamp", lamps=[[0, .80, 8.28]]))
 for i, s in enumerate((-1041.2, -1051.0)):                                                                 # the two floodlights over the entrance
     d["lights"].append(dict(name=f"entrada {i + 1}", kind="flood", ts=[-173.35, s], z=5.2, aim_ts=[-186.0, s], color=[1.0, .97, .9], range_m=45))
 for b in d["buildings"]:
@@ -160,7 +233,7 @@ for b in d["buildings"]:
         b["night_ref"] = 60
 # default roads of X-Plane 11 that would cross the runway or lie on the roads traced here
 d["xplane"]["roads_xp11"] = [[-70, -1100, 45, -700], [40, -1290, 125, -680], [-75, -1400, -45, -1095], [-215, -1113, -75, -1000], [-76, -700, 76, 1254], [-185, 120, -76, 275], [76, 290, 180, 312]]
-d["objects"], d["library_objects"] = objects, library
+d["objects"], d["library_objects"], d["xplane"]["raw_objects"] = objects, library, raw
 with open(PATH, "w", encoding="utf-8", newline="\n") as f:
     json.dump(d, f, indent=1, ensure_ascii=False)
-print(f"OK    {len(objects)} own objects ({k} fence sections), {len(library)} library objects")
+print(f"OK    {len(objects)} own objects ({k} fence sections), {len(raw)} finished models, {len(library)} library objects")

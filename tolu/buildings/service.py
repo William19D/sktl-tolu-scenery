@@ -57,7 +57,7 @@ def subestacion(m):
     f, _ = oriented(m, (-159.75, -1093.45), (-168.15, -1090.28))
     w, d, eave, ridge = 8.98, 5.2, 3.02, 4.35
     doors = [(.75, 2.60, .12, 2.18), (6.35, 8.20, .12, 2.18)]
-    shell(f, w, d, eave, "wall_celeste", doors, right=[(1.7, 2.7, 1.2, 2.15)], gable=ridge)
+    shell(f, w, d, eave, "wall_blue", doors, right=[(1.7, 2.7, 1.2, 2.15)], gable=ridge)
     for a0, a1, _, _ in doors:
         pc.door(f, a0, a1, 2.18, 2, "dark_brown", depth=.08)
         mid = (a0 + a1) / 2
@@ -79,7 +79,11 @@ def caseta_blanca(m):
     """Small plant room: blue walls, white slab, two dark doors to the road."""
     f, w = oriented(m, (-150.95, -1091.2), (-155.35, -1091.75))
     doors = [(.55, 1.45, .10, 2.05), (2.95, 3.85, .10, 2.05)]
-    shell(f, w, 5.2, 2.5, "wall_celeste", doors)
+    shell(f, w, 5.2, 2.5, "wall_blue", doors)
+    g = f.at(0, -5.2, 0, -90)                                                  # notice on the wall that looks at the apron; its text cannot be read in the video
+    g.box(.35, .97, -.005, .03, .95, 1.80, "white")
+    for i in range(5):
+        g.box(.42, .90 - .08 * (i % 2), .028, .034, 1.62 - .13 * i, 1.67 - .13 * i, "ink_blue")
     for a0, a1, _, _ in doors:
         pc.door(f, a0, a1, 2.05, 1, "dark_brown")
     f.box(-.35, w + .35, -5.55, .45, 2.48, 2.66, "white", "concrete_old")
