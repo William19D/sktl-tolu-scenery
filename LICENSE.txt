@@ -1,0 +1,50 @@
+LICENSE
+
+SKTL: Golfo de Morrosquillo Airport (Tolú, Colombia)
+Scenery for X-Plane 12 and X-Plane 11
+Copyright © 2026 William19D - https://github.com/William19D
+
+This scenery is free, and it has to stay free.
+
+It is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike
+4.0 International License (CC BY-NC-SA 4.0). The legal text is at:
+  https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.en
+  https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.es (Spanish)
+
+It covers everything made for this scenery, in its repository and in its
+packages: 3D models, textures, ground, layout, code and texts.
+
+In short:
+
+YOU MAY
+- Use the scenery in your simulator and share it.
+- Change it, and use its models and textures in other free projects.
+- Convert it to any other simulator, as long as the conversion is free.
+- Use it for education: teaching, study and research. The author always allows
+  this, as long as nobody sells the scenery or any part of it.
+
+YOU MUST
+- Give credit to William19D, with a link to
+  https://github.com/William19D/sktl-tolu-scenery, and say if you changed
+  something.
+- Publish conversions and changed versions under this same license, so that
+  they stay free too.
+
+YOU MAY NOT
+- Sell the scenery, its models, its textures, a conversion or any other part
+  of it.
+- Put any of it in a paid product, or ask for money or a paid membership to
+  download it.
+
+Selling any of this infringes the copyright of the author, who will take legal
+action against whoever does it.
+
+NOT COVERED: this belongs to others and keeps their terms
+- Names, logos and liveries of airlines and companies.
+- Map data © OpenStreetMap contributors, ODbL 1.0:
+  https://www.openstreetmap.org/copyright
+- The free libraries that the scenery uses. They are not included: whoever
+  converts the scenery needs other objects or the permission of their authors.
+
+This summary does not replace the legal text of the license. Everything comes
+as it is, without warranty. Not for real navigation.
